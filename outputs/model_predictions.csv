@@ -1,0 +1,751 @@
+application_id,age,age_group,gender,region_tier,geo_region,employment_type,education_level,annual_income,income_segment,loan_amount,debt_to_income,utilization,credit_history_years,employment_years,late_payments_12m,inquiries_6m,existing_loans,savings_ratio,creditworthy,predicted_score,predicted_label,approval_decision
+APP-100000,25,21-29,Female,Tier 1,West,Self-Employed,Bachelor,218571.78,Upper-Middle,97165.49,0.0678,0.5106,2.1,6.6,2,0,1,0.2301,1,0.842083,1,通过
+APP-100004,40,40-49,Female,Tier 2,West,Salaried,Bachelor,142043.67,Upper-Middle,57694.74,0.6739,0.99,14.6,13.9,2,2,2,0.1804,1,0.147367,0,复核 / 拒绝
+APP-100005,59,50-65,Male,Tier 1,West,Salaried,High School,33009.65,Low,12000.0,0.2847,0.8047,40.0,35.0,5,1,1,0.4082,0,0.471884,0,复核 / 拒绝
+APP-100008,30,30-39,Male,Tier 3,Central,Salaried,Bachelor,124747.03,Middle,60818.18,0.14,0.1738,7.5,8.8,1,2,1,0.0899,0,0.600565,1,通过
+APP-100009,25,21-29,Male,Tier 1,East,Salaried,High School,130894.42,Middle,65504.82,0.1272,0.3749,4.3,0.0,0,2,2,0.0329,1,0.419749,0,复核 / 拒绝
+APP-100010,44,40-49,Female,Tier 3,West,Salaried,Bachelor,42524.69,Low,12000.0,0.2251,0.3242,23.3,23.7,1,1,0,0.1637,1,0.610525,1,通过
+APP-100012,54,50-65,Female,Tier 1,East,Salaried,Bachelor,143644.39,Upper-Middle,68934.34,0.3232,0.3491,33.7,35.0,5,1,0,0.4767,1,0.958388,1,通过
+APP-100015,56,50-65,Male,Tier 3,West,Salaried,High School,123301.9,Middle,29622.84,0.5446,0.2432,37.6,30.8,1,2,1,0.129,1,0.833981,1,通过
+APP-100019,41,40-49,Male,Tier 2,East,Salaried,High School,174772.77,Upper-Middle,75398.38,0.1636,0.6271,20.0,25.0,4,5,4,0.4472,1,0.700662,1,通过
+APP-100021,37,30-39,Female,Tier 3,East,Contract,Bachelor,86675.72,Middle,49672.25,0.2799,0.5164,7.6,9.5,1,3,1,0.3416,1,0.300905,0,复核 / 拒绝
+APP-100032,25,21-29,Female,Tier 3,Central,Contract,Bachelor,96396.14,Middle,25084.31,0.1257,0.2363,6.1,0.0,3,0,2,0.0733,0,0.389702,0,复核 / 拒绝
+APP-100037,58,50-65,Female,Tier 1,West,Self-Employed,Master+,257205.26,High,32214.84,0.05,0.6452,39.4,30.2,1,4,1,0.3327,1,0.983459,1,通过
+APP-100040,28,21-29,Female,Tier 1,South,Contract,Master+,155230.34,Upper-Middle,69936.26,0.2904,0.36,7.6,11.1,2,0,4,0.2066,1,0.608062,1,通过
+APP-100041,55,50-65,Male,Tier 1,West,Self-Employed,Bachelor,123739.27,Middle,36923.05,0.0647,0.2451,34.0,35.0,2,2,2,0.3168,1,0.949698,1,通过
+APP-100044,24,21-29,Female,Tier 2,East,Salaried,Bachelor,62480.7,Low,15218.74,0.297,0.4499,5.3,1.9,2,0,3,0.1096,0,0.196279,0,复核 / 拒绝
+APP-100046,41,40-49,Female,Tier 2,West,Salaried,Bachelor,101243.26,Middle,28624.6,0.0635,0.5221,18.9,24.8,1,0,0,0.1915,0,0.845562,1,通过
+APP-100048,51,50-65,Male,Tier 1,East,Salaried,Bachelor,150279.16,Upper-Middle,32039.07,0.5187,0.3332,30.2,24.7,1,2,3,0.1771,1,0.867222,1,通过
+APP-100056,45,40-49,Male,Tier 2,South,Salaried,High School,120626.29,Middle,34094.55,0.05,0.2795,25.9,23.7,2,0,1,0.1996,1,0.93495,1,通过
+APP-100058,54,50-65,Female,Tier 3,Central,Contract,High School,46109.59,Low,14399.48,0.5667,0.7469,35.2,35.0,7,2,1,0.2105,1,0.130402,0,复核 / 拒绝
+APP-100060,62,50-65,Female,Tier 2,East,Self-Employed,Bachelor,173893.06,Upper-Middle,78908.84,0.3905,0.5177,40.0,35.0,0,0,2,0.4173,1,0.982126,1,通过
+APP-100064,39,30-39,Female,Tier 2,South,Contract,High School,80948.31,Middle,34562.58,0.5143,0.3612,25.7,18.2,0,2,1,0.4182,1,0.608706,1,通过
+APP-100065,35,30-39,Male,Tier 1,Central,Salaried,High School,129027.54,Middle,67168.57,0.4082,0.2846,6.6,10.3,1,0,3,0.3197,1,0.495748,0,复核 / 拒绝
+APP-100068,24,21-29,Male,Tier 2,Central,Self-Employed,Bachelor,141383.33,Upper-Middle,45977.56,0.0747,0.2704,8.5,5.5,1,3,0,0.3014,1,0.640536,1,通过
+APP-100071,29,21-29,Female,Tier 2,Central,Salaried,Bachelor,138032.94,Middle,77280.84,0.2135,0.3539,14.5,4.2,4,0,1,0.2579,1,0.663169,1,通过
+APP-100074,51,50-65,Female,Tier 2,South,Contract,High School,98465.76,Middle,20943.59,0.6258,0.3944,23.6,25.0,2,1,0,0.2633,1,0.557814,1,通过
+APP-100076,35,30-39,Female,Tier 1,West,Self-Employed,Bachelor,202084.51,Upper-Middle,34952.2,0.1729,0.2144,20.3,15.7,0,0,3,0.2653,1,0.970076,1,通过
+APP-100080,63,50-65,Male,Tier 2,Central,Salaried,Bachelor,181975.12,Upper-Middle,41581.1,0.1629,0.5386,38.0,33.8,2,2,0,0.1707,1,0.969639,1,通过
+APP-100081,40,40-49,Male,Tier 2,West,Salaried,Master+,101803.37,Middle,56274.53,0.4156,0.4413,21.5,15.3,1,1,4,0.1942,0,0.381147,0,复核 / 拒绝
+APP-100082,28,21-29,Male,Tier 1,Central,Salaried,Bachelor,120541.74,Middle,57136.49,0.399,0.6752,6.4,5.8,2,2,3,0.2296,0,0.16476,0,复核 / 拒绝
+APP-100084,49,40-49,Male,Tier 1,South,Salaried,High School,142761.71,Upper-Middle,68511.49,0.5638,0.7264,26.8,27.7,4,4,0,0.3672,1,0.461866,0,复核 / 拒绝
+APP-100089,58,50-65,Female,Tier 1,South,Self-Employed,High School,78071.59,Low,37670.32,0.4374,0.4678,38.1,27.3,2,1,1,0.2262,1,0.652295,1,通过
+APP-100092,58,50-65,Female,Tier 2,West,Salaried,Bachelor,37684.81,Low,12000.0,0.2591,0.4709,38.2,35.0,1,1,1,0.307,1,0.80503,1,通过
+APP-100099,27,21-29,Female,Tier 1,South,Contract,Master+,107963.05,Middle,18682.12,0.2737,0.6805,4.2,8.3,3,0,4,0.2105,1,0.194289,0,复核 / 拒绝
+APP-100104,56,50-65,Male,Tier 2,East,Salaried,Bachelor,98417.72,Middle,52006.22,0.2719,0.3873,34.0,34.8,2,1,2,0.3798,1,0.925929,1,通过
+APP-100106,56,50-65,Male,Tier 3,Central,Contract,Bachelor,106697.01,Middle,23489.59,0.197,0.5577,36.1,35.0,1,3,1,0.3788,1,0.887124,1,通过
+APP-100107,50,50-65,Female,Tier 2,West,Contract,Master+,107953.58,Middle,45476.53,0.05,0.7218,31.4,17.8,0,0,1,0.1866,1,0.798185,1,通过
+APP-100109,52,50-65,Female,Tier 1,Central,Salaried,High School,96410.69,Middle,31867.24,0.05,0.413,30.9,27.9,0,1,1,0.3042,1,0.904024,1,通过
+APP-100112,46,40-49,Male,Tier 2,Central,Self-Employed,Master+,115684.14,Middle,66649.16,0.7093,0.6192,29.4,18.3,7,3,5,0.1465,0,0.047051,0,复核 / 拒绝
+APP-100113,41,40-49,Female,Tier 1,East,Salaried,Bachelor,116133.25,Middle,48106.19,0.4423,0.3919,18.9,20.2,3,3,1,0.2137,1,0.517365,1,通过
+APP-100114,43,40-49,Female,Tier 3,West,Salaried,Bachelor,128483.95,Middle,25949.57,0.333,0.3157,26.9,24.6,1,2,2,0.1614,0,0.837706,1,通过
+APP-100118,32,30-39,Female,Tier 2,Central,Salaried,Bachelor,142927.95,Upper-Middle,28792.59,0.0568,0.2679,14.8,9.0,2,0,3,0.2366,1,0.860948,1,通过
+APP-100120,40,40-49,Female,Tier 1,West,Salaried,High School,113306.22,Middle,38486.66,0.4292,0.1678,18.0,16.6,0,2,3,0.1252,1,0.554702,1,通过
+APP-100121,51,50-65,Male,Tier 1,East,Contract,Bachelor,126129.22,Middle,49697.63,0.2506,0.7382,29.5,27.3,3,1,2,0.0887,1,0.76037,1,通过
+APP-100124,59,50-65,Male,Tier 3,East,Salaried,High School,76731.65,Low,15022.36,0.2296,0.4678,35.0,34.3,1,0,0,0.2793,1,0.90556,1,通过
+APP-100125,46,40-49,Female,Tier 1,East,Salaried,High School,98393.22,Middle,48934.27,0.7023,0.9391,25.0,27.0,5,3,2,0.1983,0,0.094529,0,复核 / 拒绝
+APP-100127,55,50-65,Male,Tier 3,West,Self-Employed,Bachelor,141446.5,Upper-Middle,79181.6,0.591,0.6373,40.0,35.0,2,0,3,0.1755,1,0.818069,1,通过
+APP-100130,46,40-49,Female,Tier 2,South,Self-Employed,Bachelor,114753.14,Middle,31103.94,0.11,0.5085,27.0,17.4,3,0,4,0.1574,1,0.777872,1,通过
+APP-100134,56,50-65,Male,Tier 3,East,Salaried,Bachelor,89374.27,Middle,34795.74,0.8036,0.4775,33.3,35.0,4,3,3,0.1326,0,0.333116,0,复核 / 拒绝
+APP-100136,48,40-49,Male,Tier 3,East,Salaried,High School,88709.25,Middle,33469.31,0.3186,0.4783,31.3,19.9,1,1,1,0.2162,0,0.732667,1,通过
+APP-100139,40,40-49,Female,Tier 1,East,Salaried,Bachelor,129163.6,Middle,42275.33,0.0879,0.2654,17.4,13.2,3,2,2,0.1799,1,0.794018,1,通过
+APP-100140,65,50-65,Male,Tier 1,East,Self-Employed,Bachelor,204147.48,Upper-Middle,99059.07,0.5768,0.3638,40.0,35.0,4,2,4,0.1463,1,0.92164,1,通过
+APP-100142,33,30-39,Female,Tier 2,Central,Self-Employed,Bachelor,135118.79,Middle,68654.36,0.2099,0.4318,12.0,4.8,1,2,1,0.2491,1,0.483602,0,复核 / 拒绝
+APP-100144,65,50-65,Male,Tier 3,South,Salaried,Master+,172442.26,Upper-Middle,53384.06,0.3314,0.2934,40.0,35.0,0,2,1,0.2256,1,0.973597,1,通过
+APP-100146,22,21-29,Male,Tier 1,West,Salaried,Master+,125702.18,Middle,50061.69,0.3462,0.4059,6.3,0.0,2,0,1,0.349,1,0.371253,0,复核 / 拒绝
+APP-100150,59,50-65,Female,Tier 1,East,Salaried,Bachelor,129825.12,Middle,22483.42,0.05,0.4782,39.1,35.0,2,0,1,0.2658,0,0.983344,1,通过
+APP-100151,33,30-39,Female,Tier 3,East,Contract,Bachelor,66735.34,Low,13986.0,0.2134,0.4051,11.3,11.1,1,0,1,0.4031,0,0.623993,1,通过
+APP-100152,62,50-65,Male,Tier 2,East,Self-Employed,High School,127639.59,Middle,35899.59,0.2258,0.5986,35.1,35.0,0,2,1,0.1674,1,0.875531,1,通过
+APP-100155,50,50-65,Female,Tier 2,South,Salaried,Bachelor,141280.47,Upper-Middle,57132.88,0.3321,0.8088,29.6,22.4,2,0,4,0.2214,1,0.808466,1,通过
+APP-100160,65,50-65,Male,Tier 2,East,Salaried,High School,53292.09,Low,12000.0,0.2076,0.5993,40.0,35.0,1,1,3,0.1646,1,0.766792,1,通过
+APP-100162,39,30-39,Male,Tier 3,Central,Self-Employed,Master+,167215.89,Upper-Middle,89077.02,0.5659,0.5184,22.1,12.4,0,1,0,0.4038,0,0.615702,1,通过
+APP-100166,35,30-39,Male,Tier 2,Central,Salaried,Bachelor,119409.18,Middle,50328.31,0.0922,0.3794,7.9,11.4,1,2,3,0.1469,0,0.522706,1,通过
+APP-100171,25,21-29,Female,Tier 3,Central,Self-Employed,High School,81864.97,Middle,13014.51,0.2912,0.4027,3.5,8.2,2,1,1,0.2765,0,0.162505,0,复核 / 拒绝
+APP-100173,53,50-65,Female,Tier 3,West,Salaried,High School,116307.5,Middle,44262.13,0.4094,0.5021,31.4,26.6,1,2,0,0.122,1,0.695332,1,通过
+APP-100177,28,21-29,Female,Tier 3,Central,Contract,High School,82272.73,Middle,24797.97,0.2272,0.7014,8.7,6.1,0,1,1,0.01,1,0.153161,0,复核 / 拒绝
+APP-100179,43,40-49,Female,Tier 3,East,Salaried,Master+,105164.69,Middle,59557.85,0.2807,0.5212,23.2,24.4,3,2,2,0.2987,1,0.552421,1,通过
+APP-100182,43,40-49,Female,Tier 2,East,Salaried,Bachelor,154278.32,Upper-Middle,78440.67,0.4663,0.6567,22.6,21.4,3,1,1,0.1784,1,0.704171,1,通过
+APP-100183,52,50-65,Female,Tier 1,West,Contract,Master+,190368.07,Upper-Middle,76203.93,0.2323,0.3081,40.0,26.5,1,1,1,0.4079,1,0.983093,1,通过
+APP-100188,31,30-39,Male,Tier 2,West,Salaried,Bachelor,103018.44,Middle,48112.68,0.2733,0.7794,13.9,8.8,0,1,1,0.2441,1,0.413221,0,复核 / 拒绝
+APP-100189,34,30-39,Male,Tier 1,South,Contract,Master+,81682.26,Middle,43522.41,0.3063,0.3851,5.7,15.4,1,2,0,0.1182,1,0.224223,0,复核 / 拒绝
+APP-100190,51,50-65,Female,Tier 1,Central,Salaried,Bachelor,169788.14,Upper-Middle,42802.15,0.0886,0.3009,32.5,34.7,0,1,0,0.459,1,0.991927,1,通过
+APP-100193,37,30-39,Female,Tier 2,West,Self-Employed,High School,97610.5,Middle,50579.93,0.1886,0.4074,16.3,11.6,0,1,3,0.1354,0,0.431095,0,复核 / 拒绝
+APP-100194,64,50-65,Female,Tier 1,East,Self-Employed,Bachelor,210981.7,Upper-Middle,25644.34,0.3284,0.2843,38.1,35.0,4,3,2,0.3731,1,0.978661,1,通过
+APP-100195,24,21-29,Male,Tier 3,East,Self-Employed,High School,75613.12,Low,12366.77,0.6184,0.3547,1.0,6.2,1,2,1,0.1431,0,0.059286,0,复核 / 拒绝
+APP-100198,36,30-39,Male,Tier 3,South,Salaried,Bachelor,124906.47,Middle,66351.73,0.2227,0.8328,6.8,16.2,1,3,1,0.3148,1,0.388666,0,复核 / 拒绝
+APP-100199,64,50-65,Female,Tier 1,South,Salaried,Bachelor,171351.32,Upper-Middle,25796.68,0.2902,0.3552,40.0,33.0,0,2,1,0.2539,1,0.985043,1,通过
+APP-100207,64,50-65,Female,Tier 3,South,Self-Employed,High School,94443.78,Middle,19016.11,0.2752,0.1874,38.7,35.0,0,3,3,0.248,1,0.878791,1,通过
+APP-100211,53,50-65,Male,Tier 1,South,Salaried,Bachelor,163300.85,Upper-Middle,56119.67,0.2,0.1762,34.1,33.6,1,4,3,0.2938,1,0.970557,1,通过
+APP-100223,30,30-39,Male,Tier 1,South,Salaried,High School,59314.89,Low,12000.0,0.5121,0.5237,9.0,0.0,1,2,1,0.3822,0,0.10744,0,复核 / 拒绝
+APP-100224,53,50-65,Male,Tier 1,East,Salaried,High School,128595.36,Middle,46293.6,0.446,0.4694,27.5,35.0,0,0,0,0.1629,1,0.894672,1,通过
+APP-100225,34,30-39,Male,Tier 1,East,Salaried,High School,167102.83,Upper-Middle,65437.92,0.3764,0.6148,10.0,11.4,0,2,1,0.1655,1,0.56551,1,通过
+APP-100228,45,40-49,Female,Tier 2,East,Self-Employed,Master+,193789.68,Upper-Middle,61939.2,0.408,0.61,29.6,19.1,0,3,1,0.3743,1,0.843489,1,通过
+APP-100232,21,21-29,Male,Tier 2,West,Self-Employed,High School,45612.56,Low,17104.19,0.5275,0.7453,1.0,0.0,8,0,0,0.0634,0,0.006248,0,复核 / 拒绝
+APP-100233,55,50-65,Female,Tier 1,South,Self-Employed,Bachelor,144567.73,Upper-Middle,58002.1,0.4549,0.2739,39.9,27.8,0,1,4,0.4281,1,0.959392,1,通过
+APP-100234,43,40-49,Male,Tier 1,West,Salaried,Bachelor,79789.73,Low,39401.06,0.3649,0.6206,24.6,24.7,4,2,0,0.1223,0,0.353284,0,复核 / 拒绝
+APP-100235,53,50-65,Female,Tier 1,West,Self-Employed,Bachelor,151436.31,Upper-Middle,86559.06,0.3013,0.6933,33.3,35.0,3,0,1,0.1171,1,0.86256,1,通过
+APP-100240,27,21-29,Female,Tier 3,East,Contract,High School,78880.07,Low,42060.62,0.665,0.4735,6.3,6.0,0,1,1,0.3292,0,0.149756,0,复核 / 拒绝
+APP-100241,47,40-49,Male,Tier 2,South,Salaried,High School,88959.85,Middle,51336.08,0.554,0.6361,22.4,24.0,1,2,2,0.2548,1,0.338809,0,复核 / 拒绝
+APP-100242,25,21-29,Male,Tier 1,West,Salaried,High School,43979.27,Low,19241.2,0.5356,0.4596,7.2,4.8,1,1,2,0.0805,0,0.052504,0,复核 / 拒绝
+APP-100251,43,40-49,Male,Tier 1,Central,Salaried,Bachelor,112309.27,Middle,17163.0,0.3871,0.7445,24.9,22.0,1,1,2,0.0586,1,0.517636,1,通过
+APP-100259,47,40-49,Male,Tier 2,South,Salaried,Bachelor,111194.54,Middle,62878.97,0.2923,0.3356,26.4,28.8,2,1,2,0.2031,1,0.860408,1,通过
+APP-100263,62,50-65,Male,Tier 1,South,Salaried,High School,152115.07,Upper-Middle,28423.91,0.2887,0.328,38.8,35.0,0,1,1,0.1349,1,0.973546,1,通过
+APP-100266,41,40-49,Female,Tier 1,South,Self-Employed,Master+,145657.97,Upper-Middle,34722.28,0.5128,0.536,21.3,18.3,0,4,1,0.2451,1,0.412285,0,复核 / 拒绝
+APP-100267,36,30-39,Male,Tier 2,South,Salaried,Bachelor,54089.85,Low,18707.98,0.4721,0.5383,16.5,22.0,4,1,1,0.3643,0,0.300866,0,复核 / 拒绝
+APP-100269,47,40-49,Female,Tier 2,Central,Self-Employed,Bachelor,212553.76,Upper-Middle,68836.37,0.5719,0.7706,25.0,28.4,4,2,4,0.378,1,0.706879,1,通过
+APP-100278,23,21-29,Female,Tier 2,Central,Salaried,Bachelor,80657.93,Middle,36527.2,0.4484,0.4411,7.9,0.0,4,2,1,0.4023,1,0.123521,0,复核 / 拒绝
+APP-100280,33,30-39,Female,Tier 2,East,Salaried,Bachelor,197976.04,Upper-Middle,51217.05,0.4133,0.3252,19.1,11.8,1,0,0,0.3642,1,0.957488,1,通过
+APP-100291,33,30-39,Female,Tier 2,East,Salaried,High School,115191.69,Middle,39383.21,0.1392,0.7905,9.5,18.7,4,1,0,0.2441,1,0.423445,0,复核 / 拒绝
+APP-100293,35,30-39,Female,Tier 3,Central,Salaried,Master+,132111.52,Middle,71831.32,0.5847,0.4037,14.7,16.4,1,0,2,0.2057,1,0.415301,0,复核 / 拒绝
+APP-100294,45,40-49,Female,Tier 2,East,Salaried,Bachelor,85838.48,Middle,20656.15,0.2556,0.2742,24.8,12.8,3,3,2,0.2447,1,0.585886,1,通过
+APP-100300,37,30-39,Female,Tier 3,West,Salaried,High School,55721.18,Low,19054.76,0.5887,0.3995,15.4,17.8,7,2,1,0.4061,0,0.087618,0,复核 / 拒绝
+APP-100304,45,40-49,Female,Tier 3,East,Self-Employed,Bachelor,110391.5,Middle,58586.03,0.2668,0.6357,22.4,29.0,0,0,1,0.1677,1,0.78867,1,通过
+APP-100305,27,21-29,Male,Tier 3,Central,Contract,Bachelor,83510.21,Middle,39476.25,0.6373,0.5546,17.4,8.6,1,1,1,0.0442,1,0.154923,0,复核 / 拒绝
+APP-100311,51,50-65,Male,Tier 2,Central,Contract,Bachelor,59250.2,Low,24587.87,0.5503,0.4786,34.5,35.0,0,5,0,0.0384,1,0.336697,0,复核 / 拒绝
+APP-100313,33,30-39,Male,Tier 2,West,Self-Employed,High School,153901.51,Upper-Middle,67926.96,0.3425,0.4038,17.1,14.7,2,2,2,0.2955,1,0.579238,1,通过
+APP-100317,53,50-65,Female,Tier 2,Central,Salaried,Bachelor,125220.95,Middle,68039.77,0.5055,0.803,37.2,30.8,4,1,1,0.297,1,0.690531,1,通过
+APP-100319,55,50-65,Male,Tier 1,West,Salaried,Bachelor,214746.86,Upper-Middle,115842.46,0.1833,0.5674,40.0,34.9,1,1,1,0.4368,1,0.993142,1,通过
+APP-100320,35,30-39,Female,Tier 1,South,Salaried,Master+,128673.78,Middle,36621.23,0.7289,0.2562,13.1,21.9,1,2,2,0.1642,1,0.364317,0,复核 / 拒绝
+APP-100323,62,50-65,Male,Tier 1,South,Self-Employed,Master+,169322.54,Upper-Middle,85261.22,0.2805,0.1553,37.5,35.0,3,4,0,0.3584,1,0.93617,1,通过
+APP-100326,31,30-39,Male,Tier 2,Central,Self-Employed,Bachelor,129199.4,Middle,31054.71,0.3077,0.8188,8.8,10.2,6,0,2,0.4411,0,0.244215,0,复核 / 拒绝
+APP-100329,45,40-49,Male,Tier 2,West,Salaried,Bachelor,163674.61,Upper-Middle,49741.68,0.1091,0.9443,28.8,19.6,0,0,0,0.2683,1,0.929571,1,通过
+APP-100335,57,50-65,Male,Tier 3,East,Salaried,Master+,117464.43,Middle,31620.08,0.2611,0.2542,36.9,35.0,1,0,1,0.2949,1,0.961839,1,通过
+APP-100336,64,50-65,Female,Tier 2,East,Salaried,Bachelor,143756.68,Upper-Middle,24071.24,0.303,0.3076,39.8,35.0,0,1,3,0.2487,1,0.979962,1,通过
+APP-100337,35,30-39,Male,Tier 2,West,Self-Employed,High School,104777.0,Middle,33342.0,0.1424,0.4075,12.0,4.1,3,1,1,0.2629,0,0.352662,0,复核 / 拒绝
+APP-100344,61,50-65,Male,Tier 1,West,Salaried,Bachelor,129634.71,Middle,26459.79,0.4407,0.3244,39.3,33.2,2,1,0,0.3281,1,0.948166,1,通过
+APP-100347,63,50-65,Female,Tier 2,East,Salaried,Bachelor,190843.22,Upper-Middle,69455.37,0.5375,0.5979,38.7,35.0,2,0,1,0.3705,1,0.976197,1,通过
+APP-100349,28,21-29,Female,Tier 3,Central,Contract,High School,55816.97,Low,29016.91,0.3293,0.3581,11.9,13.9,1,2,2,0.1997,1,0.18408,0,复核 / 拒绝
+APP-100357,61,50-65,Female,Tier 2,East,Salaried,Bachelor,107873.2,Middle,48167.23,0.2509,0.1656,39.7,35.0,2,1,3,0.2582,1,0.962888,1,通过
+APP-100360,59,50-65,Female,Tier 1,South,Contract,High School,86892.43,Middle,21722.85,0.3527,0.3749,36.4,34.4,1,1,1,0.4012,1,0.90342,1,通过
+APP-100364,26,21-29,Male,Tier 2,West,Salaried,Master+,89757.2,Middle,51291.29,0.62,0.4881,2.0,8.3,0,1,2,0.3094,0,0.098512,0,复核 / 拒绝
+APP-100369,55,50-65,Female,Tier 2,East,Self-Employed,High School,135026.39,Middle,28453.39,0.2216,0.6312,25.1,35.0,1,0,0,0.2897,1,0.896821,1,通过
+APP-100375,25,21-29,Male,Tier 1,West,Contract,Bachelor,33045.56,Low,15333.88,0.3259,0.4224,4.9,0.0,0,2,2,0.2902,0,0.101381,0,复核 / 拒绝
+APP-100376,54,50-65,Female,Tier 2,South,Salaried,High School,101238.45,Middle,41422.15,0.3023,0.3407,37.8,29.0,2,0,2,0.1386,1,0.895082,1,通过
+APP-100385,26,21-29,Female,Tier 1,East,Self-Employed,Bachelor,128180.86,Middle,36384.64,0.2731,0.8717,4.4,3.5,0,0,3,0.1956,0,0.302004,0,复核 / 拒绝
+APP-100387,58,50-65,Male,Tier 3,South,Self-Employed,Bachelor,129416.59,Middle,35493.41,0.146,0.6583,34.0,34.8,4,1,1,0.0941,1,0.860264,1,通过
+APP-100388,61,50-65,Female,Tier 2,West,Salaried,Master+,123699.23,Middle,52510.77,0.4869,0.4617,40.0,35.0,0,2,2,0.3415,0,0.858233,1,通过
+APP-100391,29,21-29,Female,Tier 2,West,Contract,High School,54048.65,Low,23878.48,0.5651,0.7441,7.6,15.2,3,2,0,0.2269,0,0.040152,0,复核 / 拒绝
+APP-100396,23,21-29,Female,Tier 1,East,Salaried,Bachelor,217908.26,Upper-Middle,71738.87,0.1832,0.369,4.0,0.0,3,1,4,0.2704,1,0.830448,1,通过
+APP-100399,34,30-39,Male,Tier 1,Central,Salaried,Master+,35085.16,Low,18690.3,0.4281,0.468,15.9,12.6,1,2,1,0.2795,0,0.101006,0,复核 / 拒绝
+APP-100406,40,40-49,Female,Tier 3,South,Salaried,Bachelor,90095.48,Middle,45736.33,0.5812,0.231,22.0,18.7,1,5,1,0.3638,1,0.430697,0,复核 / 拒绝
+APP-100412,33,30-39,Male,Tier 3,East,Self-Employed,Bachelor,52096.86,Low,12000.0,0.944,0.319,18.9,14.2,0,3,1,0.01,0,0.061727,0,复核 / 拒绝
+APP-100413,26,21-29,Female,Tier 1,West,Salaried,Bachelor,122108.43,Middle,69043.06,0.0749,0.794,1.1,1.6,2,1,1,0.2241,0,0.285287,0,复核 / 拒绝
+APP-100417,26,21-29,Female,Tier 1,Central,Salaried,Master+,49351.95,Low,23881.84,0.4399,0.5541,5.6,7.7,1,0,1,0.1892,0,0.07379,0,复核 / 拒绝
+APP-100422,55,50-65,Male,Tier 3,Central,Salaried,Bachelor,87399.55,Middle,31909.3,0.6452,0.5112,37.2,30.4,0,0,2,0.2232,1,0.743469,1,通过
+APP-100427,57,50-65,Female,Tier 3,West,Salaried,Master+,121371.78,Middle,65675.41,0.5833,0.5645,40.0,32.4,0,2,0,0.2612,1,0.764314,1,通过
+APP-100430,24,21-29,Male,Tier 2,South,Salaried,Bachelor,121879.59,Middle,28878.0,0.1075,0.4287,1.0,0.0,1,0,3,0.2832,1,0.604558,1,通过
+APP-100431,54,50-65,Male,Tier 1,West,Salaried,Bachelor,156068.21,Upper-Middle,77848.23,0.1019,0.3152,32.6,26.0,1,0,0,0.2267,1,0.978949,1,通过
+APP-100436,46,40-49,Male,Tier 1,West,Self-Employed,High School,156036.75,Upper-Middle,44338.71,0.1927,0.4682,29.3,26.2,2,2,0,0.3356,1,0.88512,1,通过
+APP-100438,24,21-29,Male,Tier 1,Central,Self-Employed,Bachelor,195639.76,Upper-Middle,66090.14,0.5298,0.5243,1.8,0.0,2,0,2,0.2258,1,0.389717,0,复核 / 拒绝
+APP-100441,34,30-39,Male,Tier 2,East,Salaried,Bachelor,149168.21,Upper-Middle,34775.68,0.0552,0.5576,14.9,13.6,2,1,0,0.2105,1,0.857579,1,通过
+APP-100447,64,50-65,Male,Tier 3,East,Salaried,Bachelor,74658.58,Low,34310.13,0.3171,0.4313,40.0,35.0,1,3,3,0.122,1,0.785035,1,通过
+APP-100450,64,50-65,Male,Tier 1,East,Salaried,Bachelor,107778.83,Middle,54670.9,0.0758,0.5826,40.0,35.0,1,0,1,0.01,1,0.952538,1,通过
+APP-100453,22,21-29,Male,Tier 2,East,Salaried,Bachelor,141970.44,Upper-Middle,17880.41,0.0877,0.4616,1.0,0.0,3,1,0,0.2072,1,0.582564,1,通过
+APP-100460,53,50-65,Male,Tier 2,East,Contract,Bachelor,134059.13,Middle,50191.74,0.2832,0.1679,26.9,35.0,0,2,2,0.2792,1,0.955981,1,通过
+APP-100462,54,50-65,Male,Tier 2,Central,Salaried,High School,30000.0,Low,12000.0,0.2382,0.6679,36.5,35.0,3,3,2,0.0767,1,0.273885,0,复核 / 拒绝
+APP-100464,21,21-29,Female,Tier 2,South,Salaried,Master+,171804.6,Upper-Middle,46724.01,0.6688,0.5467,1.7,0.0,1,5,2,0.3794,1,0.116539,0,复核 / 拒绝
+APP-100466,28,21-29,Female,Tier 2,South,Contract,Bachelor,130668.5,Middle,71574.62,0.4255,0.5244,10.2,2.1,1,3,0,0.2531,0,0.350202,0,复核 / 拒绝
+APP-100474,49,40-49,Male,Tier 1,Central,Salaried,High School,127005.1,Middle,55540.1,0.5859,0.6525,26.2,21.6,2,0,2,0.1517,1,0.472431,0,复核 / 拒绝
+APP-100476,59,50-65,Female,Tier 2,East,Contract,Bachelor,138947.92,Middle,41468.17,0.3109,0.5002,33.3,35.0,1,1,1,0.3084,1,0.954427,1,通过
+APP-100480,33,30-39,Male,Tier 3,West,Salaried,Master+,114170.37,Middle,32497.1,0.1797,0.1338,19.4,2.3,0,0,2,0.2743,1,0.777719,1,通过
+APP-100483,56,50-65,Female,Tier 2,West,Contract,High School,137546.61,Middle,29177.81,0.0669,0.4444,32.5,30.8,1,1,0,0.2899,1,0.957093,1,通过
+APP-100489,48,40-49,Male,Tier 2,Central,Contract,Bachelor,69103.32,Low,27066.6,0.5185,0.6088,28.0,28.7,2,3,1,0.1396,0,0.275195,0,复核 / 拒绝
+APP-100493,48,40-49,Male,Tier 2,East,Salaried,Bachelor,148479.26,Upper-Middle,29734.2,0.1889,0.4784,25.4,20.2,0,1,3,0.274,1,0.932526,1,通过
+APP-100494,34,30-39,Male,Tier 2,East,Salaried,Bachelor,97322.23,Middle,24197.64,0.265,0.1782,12.3,11.5,1,0,0,0.3509,1,0.812909,1,通过
+APP-100495,39,30-39,Male,Tier 1,East,Salaried,Master+,108748.5,Middle,47285.57,0.1685,0.5253,19.2,16.2,0,2,3,0.2182,0,0.586758,1,通过
+APP-100497,37,30-39,Male,Tier 1,Central,Salaried,High School,129161.95,Middle,23276.91,0.6477,0.2811,18.1,17.3,4,4,3,0.2542,1,0.215169,0,复核 / 拒绝
+APP-100507,32,30-39,Male,Tier 2,West,Contract,Bachelor,130725.95,Middle,68441.01,0.2745,0.6636,11.7,12.9,4,2,0,0.022,1,0.286474,0,复核 / 拒绝
+APP-100510,65,50-65,Female,Tier 3,East,Contract,Bachelor,121900.3,Middle,61267.76,0.5918,0.4098,40.0,35.0,1,3,1,0.2159,1,0.850396,1,通过
+APP-100512,58,50-65,Female,Tier 1,West,Self-Employed,High School,189182.08,Upper-Middle,32716.86,0.4603,0.4833,36.5,34.6,2,1,2,0.3992,1,0.946911,1,通过
+APP-100513,57,50-65,Female,Tier 3,South,Self-Employed,High School,137978.2,Middle,65643.97,0.3867,0.4795,34.8,35.0,2,2,2,0.1076,1,0.795853,1,通过
+APP-100514,64,50-65,Female,Tier 2,Central,Salaried,Master+,126814.48,Middle,16691.78,0.3131,0.3487,40.0,35.0,1,1,1,0.1803,1,0.917531,1,通过
+APP-100523,58,50-65,Male,Tier 3,West,Self-Employed,Bachelor,114597.82,Middle,32169.13,0.4776,0.428,40.0,35.0,1,1,3,0.2404,0,0.862782,1,通过
+APP-100525,34,30-39,Male,Tier 1,Central,Salaried,High School,159731.79,Upper-Middle,25019.16,0.2881,0.657,15.5,14.9,1,2,0,0.2684,1,0.64144,1,通过
+APP-100527,27,21-29,Female,Tier 3,Central,Salaried,Bachelor,110982.99,Middle,56028.8,0.1593,0.6408,1.0,2.0,5,1,0,0.2877,0,0.192104,0,复核 / 拒绝
+APP-100529,62,50-65,Female,Tier 2,South,Contract,Master+,134135.06,Middle,50577.78,0.6019,0.6979,40.0,35.0,4,0,1,0.1515,1,0.738443,1,通过
+APP-100530,47,40-49,Female,Tier 1,Central,Contract,High School,97468.38,Middle,17032.24,0.3946,0.2691,23.1,26.8,3,1,1,0.0694,1,0.549275,1,通过
+APP-100532,28,21-29,Female,Tier 2,South,Salaried,Bachelor,85259.16,Middle,48900.82,0.3061,0.2606,8.5,12.6,0,2,1,0.0378,0,0.422864,0,复核 / 拒绝
+APP-100536,41,40-49,Female,Tier 3,Central,Contract,Bachelor,94654.19,Middle,37599.79,0.3174,0.3242,14.9,18.6,1,1,2,0.3002,1,0.602477,1,通过
+APP-100542,29,21-29,Female,Tier 1,South,Self-Employed,Bachelor,124110.4,Middle,44392.57,0.5564,0.5442,11.2,8.5,2,0,3,0.282,0,0.34669,0,复核 / 拒绝
+APP-100543,28,21-29,Male,Tier 2,South,Salaried,High School,78609.27,Low,43083.61,0.2088,0.7103,13.1,7.1,0,2,1,0.2594,0,0.28829,0,复核 / 拒绝
+APP-100556,54,50-65,Female,Tier 2,Central,Self-Employed,Bachelor,188271.51,Upper-Middle,99236.24,0.5005,0.5568,34.7,35.0,1,2,1,0.1577,1,0.889263,1,通过
+APP-100558,56,50-65,Female,Tier 3,Central,Salaried,High School,45206.29,Low,25749.02,0.363,0.6522,36.3,30.4,2,1,1,0.1994,1,0.448503,0,复核 / 拒绝
+APP-100561,22,21-29,Female,Tier 3,East,Salaried,Bachelor,89190.47,Middle,50713.73,0.2657,0.4838,1.6,0.0,3,2,3,0.1272,0,0.12704,0,复核 / 拒绝
+APP-100563,29,21-29,Female,Tier 3,East,Salaried,Master+,72215.56,Low,25346.4,0.2829,0.1841,13.2,6.5,1,4,0,0.3418,1,0.29981,0,复核 / 拒绝
+APP-100574,21,21-29,Male,Tier 1,South,Salaried,Bachelor,138771.9,Middle,78446.13,0.4397,0.3269,1.0,2.7,6,2,2,0.2833,1,0.221767,0,复核 / 拒绝
+APP-100577,44,40-49,Female,Tier 2,West,Salaried,High School,174306.06,Upper-Middle,67947.07,0.4156,0.5766,28.1,29.1,3,4,3,0.1907,1,0.665576,1,通过
+APP-100581,58,50-65,Male,Tier 3,South,Salaried,High School,65582.87,Low,34036.26,0.5162,0.8322,34.3,35.0,3,3,1,0.1761,0,0.276427,0,复核 / 拒绝
+APP-100588,58,50-65,Male,Tier 2,West,Salaried,Bachelor,131360.97,Middle,51998.49,0.2888,0.7822,38.8,35.0,2,1,0,0.3224,1,0.916936,1,通过
+APP-100590,57,50-65,Female,Tier 1,South,Salaried,Master+,197260.35,Upper-Middle,89629.63,0.447,0.2612,32.6,28.1,1,0,2,0.2529,1,0.968472,1,通过
+APP-100593,65,50-65,Male,Tier 1,Central,Salaried,Bachelor,114069.19,Middle,63540.72,0.5037,0.6375,40.0,35.0,3,3,2,0.1538,1,0.618485,1,通过
+APP-100595,57,50-65,Male,Tier 3,East,Salaried,Bachelor,108080.7,Middle,59275.46,0.3301,0.5123,40.0,32.2,3,1,2,0.2317,1,0.891476,1,通过
+APP-100602,54,50-65,Male,Tier 2,South,Salaried,Bachelor,146996.67,Upper-Middle,20231.71,0.1296,0.6547,39.0,28.2,1,1,3,0.1758,1,0.959962,1,通过
+APP-100604,58,50-65,Male,Tier 3,East,Self-Employed,High School,99640.35,Middle,43050.66,0.3401,0.6047,36.9,34.7,2,2,3,0.1312,1,0.65226,1,通过
+APP-100612,56,50-65,Male,Tier 2,East,Self-Employed,Master+,175158.69,Upper-Middle,55347.64,0.4186,0.3438,32.4,28.3,1,0,0,0.3397,1,0.951059,1,通过
+APP-100621,42,40-49,Female,Tier 1,South,Salaried,Bachelor,123402.9,Middle,25274.6,0.2724,0.1854,29.1,13.9,1,0,1,0.2457,1,0.939514,1,通过
+APP-100626,36,30-39,Female,Tier 2,East,Contract,Master+,92517.59,Middle,28830.64,0.4657,0.9386,17.5,12.0,2,3,1,0.3697,1,0.118426,0,复核 / 拒绝
+APP-100629,37,30-39,Male,Tier 1,East,Salaried,Bachelor,155334.04,Upper-Middle,52119.53,0.1494,0.7228,19.0,17.8,2,2,2,0.2841,1,0.7993,1,通过
+APP-100631,35,30-39,Male,Tier 1,South,Salaried,Master+,230138.72,High,58304.0,0.1875,0.0884,13.4,15.7,2,1,0,0.3089,1,0.970821,1,通过
+APP-100633,38,30-39,Male,Tier 2,West,Contract,Master+,107178.99,Middle,37639.18,0.5523,0.6044,14.4,14.0,1,1,4,0.2808,1,0.201993,0,复核 / 拒绝
+APP-100635,51,50-65,Female,Tier 3,West,Salaried,Bachelor,98276.32,Middle,55061.95,0.3134,0.9658,40.0,21.4,1,4,1,0.2987,0,0.535692,1,通过
+APP-100642,59,50-65,Male,Tier 2,East,Salaried,Bachelor,103975.99,Middle,45879.45,0.2929,0.5517,38.0,35.0,3,1,0,0.221,1,0.899108,1,通过
+APP-100646,41,40-49,Male,Tier 1,West,Salaried,Bachelor,147884.73,Upper-Middle,49738.71,0.4214,0.3171,20.0,16.2,2,4,1,0.227,1,0.616691,1,通过
+APP-100647,45,40-49,Female,Tier 2,East,Contract,High School,69209.69,Low,38470.03,0.6687,0.8499,27.2,19.4,3,2,3,0.1019,0,0.087279,0,复核 / 拒绝
+APP-100651,50,50-65,Female,Tier 2,Central,Self-Employed,Bachelor,92936.02,Middle,28643.85,0.352,0.2401,31.6,24.7,1,1,1,0.3832,1,0.831577,1,通过
+APP-100652,30,30-39,Male,Tier 1,South,Salaried,Bachelor,73296.99,Low,31809.16,0.3211,0.5091,6.1,10.1,2,4,0,0.1394,0,0.129455,0,复核 / 拒绝
+APP-100660,28,21-29,Female,Tier 1,South,Salaried,Master+,136176.4,Middle,53442.16,0.1278,0.745,4.3,3.1,0,4,2,0.01,0,0.158257,0,复核 / 拒绝
+APP-100661,54,50-65,Female,Tier 1,South,Salaried,Master+,157116.46,Upper-Middle,41427.32,0.2758,0.6504,31.3,35.0,1,1,1,0.1775,1,0.909343,1,通过
+APP-100662,22,21-29,Male,Tier 2,South,Salaried,Master+,114428.64,Middle,58321.16,0.4521,0.5655,1.0,5.5,1,1,3,0.3707,0,0.186922,0,复核 / 拒绝
+APP-100664,47,40-49,Female,Tier 1,South,Contract,Master+,203035.41,Upper-Middle,35601.41,0.0947,0.6515,27.3,24.3,4,1,1,0.4436,1,0.955937,1,通过
+APP-100667,59,50-65,Male,Tier 1,South,Self-Employed,Bachelor,130614.44,Middle,32257.32,0.3902,0.5998,34.7,35.0,3,1,5,0.1657,1,0.791714,1,通过
+APP-100668,62,50-65,Male,Tier 1,East,Salaried,Master+,150864.19,Upper-Middle,80202.5,0.2745,0.446,40.0,35.0,1,0,0,0.2214,1,0.968581,1,通过
+APP-100669,26,21-29,Male,Tier 2,South,Contract,Bachelor,113900.81,Middle,16887.22,0.2862,0.5432,9.1,1.6,2,1,2,0.1394,1,0.371665,0,复核 / 拒绝
+APP-100676,47,40-49,Female,Tier 1,East,Salaried,Bachelor,151435.36,Upper-Middle,51734.88,0.2264,0.2517,22.7,33.9,1,2,3,0.01,1,0.917449,1,通过
+APP-100678,44,40-49,Female,Tier 1,Central,Self-Employed,Bachelor,163835.56,Upper-Middle,25561.32,0.4117,0.3392,21.7,32.5,0,2,3,0.2933,1,0.870973,1,通过
+APP-100681,27,21-29,Male,Tier 3,South,Salaried,Bachelor,141143.69,Upper-Middle,78867.91,0.4265,0.472,10.4,0.0,1,1,4,0.2287,1,0.455231,0,复核 / 拒绝
+APP-100682,64,50-65,Male,Tier 3,South,Salaried,High School,93884.13,Middle,17806.16,0.1074,0.3939,40.0,35.0,0,2,3,0.0444,1,0.911415,1,通过
+APP-100683,64,50-65,Male,Tier 1,South,Salaried,Bachelor,120061.91,Middle,20194.26,0.2669,0.2377,40.0,35.0,4,1,1,0.2637,1,0.961058,1,通过
+APP-100689,56,50-65,Female,Tier 1,East,Salaried,Bachelor,136714.87,Middle,68192.12,0.6255,0.5837,28.7,32.4,4,1,5,0.2021,1,0.634267,1,通过
+APP-100691,56,50-65,Female,Tier 1,Central,Contract,Bachelor,92980.45,Middle,28791.73,0.5076,0.222,37.0,27.2,2,3,1,0.0971,1,0.664669,1,通过
+APP-100693,63,50-65,Female,Tier 3,South,Salaried,High School,67574.24,Low,35516.59,0.7699,0.4943,40.0,35.0,4,5,0,0.3478,0,0.284492,0,复核 / 拒绝
+APP-100698,23,21-29,Female,Tier 2,South,Salaried,Bachelor,110274.28,Middle,55173.18,0.4139,0.2313,4.9,0.0,2,1,2,0.2468,1,0.379797,0,复核 / 拒绝
+APP-100701,48,40-49,Female,Tier 3,West,Salaried,Bachelor,75878.73,Low,16665.16,0.3348,0.4132,22.5,18.0,3,3,0,0.3172,1,0.433796,0,复核 / 拒绝
+APP-100704,26,21-29,Male,Tier 2,South,Salaried,Master+,110570.58,Middle,14685.04,0.1867,0.5223,4.7,6.4,0,0,0,0.313,1,0.545697,1,通过
+APP-100707,46,40-49,Female,Tier 2,Central,Salaried,High School,83440.46,Middle,12634.6,0.3372,0.5259,21.2,18.3,3,0,0,0.1194,1,0.402342,0,复核 / 拒绝
+APP-100709,41,40-49,Male,Tier 3,West,Contract,High School,77023.29,Low,14895.58,0.4503,0.388,20.8,23.7,0,3,1,0.2474,1,0.398858,0,复核 / 拒绝
+APP-100710,51,50-65,Male,Tier 2,Central,Contract,Bachelor,99586.04,Middle,46366.16,0.05,0.6306,29.1,30.7,1,2,0,0.1945,1,0.826064,1,通过
+APP-100713,55,50-65,Female,Tier 3,Central,Salaried,High School,66824.06,Low,14864.43,0.62,0.5243,29.5,31.8,3,3,0,0.2464,0,0.248694,0,复核 / 拒绝
+APP-100715,56,50-65,Female,Tier 1,South,Salaried,High School,144471.11,Upper-Middle,32167.93,0.3594,0.6809,35.2,35.0,4,2,1,0.2829,1,0.843912,1,通过
+APP-100717,43,40-49,Male,Tier 2,East,Self-Employed,Bachelor,30000.0,Low,12678.57,0.5421,0.5805,23.4,18.9,2,0,4,0.265,1,0.188481,0,复核 / 拒绝
+APP-100718,31,30-39,Female,Tier 3,South,Salaried,Bachelor,91843.86,Middle,51626.33,0.2186,0.3729,12.6,15.3,5,2,1,0.1785,0,0.399284,0,复核 / 拒绝
+APP-100720,27,21-29,Female,Tier 3,South,Self-Employed,Bachelor,97381.35,Middle,21613.71,0.4062,0.3799,4.6,11.5,3,2,3,0.0345,0,0.141669,0,复核 / 拒绝
+APP-100721,62,50-65,Male,Tier 1,Central,Salaried,High School,121661.58,Middle,27029.74,0.5833,0.2195,36.0,35.0,1,1,1,0.2956,1,0.883097,1,通过
+APP-100727,24,21-29,Male,Tier 1,East,Self-Employed,Bachelor,110714.67,Middle,62877.48,0.0827,0.6035,10.6,0.0,0,0,0,0.3068,1,0.62732,1,通过
+APP-100732,62,50-65,Male,Tier 3,East,Contract,Bachelor,78464.58,Low,13421.2,0.3095,0.2455,40.0,33.6,4,1,3,0.0988,1,0.85312,1,通过
+APP-100742,49,40-49,Female,Tier 3,West,Contract,Master+,81168.3,Middle,32736.1,0.5088,0.4324,30.0,33.5,2,2,1,0.2323,1,0.483937,0,复核 / 拒绝
+APP-100749,28,21-29,Male,Tier 2,South,Salaried,Bachelor,93288.49,Middle,42978.4,0.0549,0.2163,6.7,2.7,2,0,2,0.2455,1,0.663336,1,通过
+APP-100750,64,50-65,Male,Tier 1,South,Self-Employed,Bachelor,153643.96,Upper-Middle,44047.72,0.5998,0.3603,40.0,35.0,1,0,1,0.5102,1,0.971195,1,通过
+APP-100754,45,40-49,Female,Tier 1,West,Salaried,High School,135004.46,Middle,16281.44,0.4663,0.6566,26.2,24.5,2,2,4,0.1293,1,0.494061,0,复核 / 拒绝
+APP-100756,54,50-65,Female,Tier 1,West,Salaried,High School,75895.05,Low,12360.38,0.3934,0.648,35.9,35.0,2,1,1,0.2037,1,0.653405,1,通过
+APP-100758,26,21-29,Female,Tier 2,East,Self-Employed,Bachelor,148076.46,Upper-Middle,31647.18,0.1335,0.4087,7.7,0.1,3,2,0,0.3177,0,0.594303,1,通过
+APP-100767,42,40-49,Female,Tier 1,East,Salaried,Master+,198429.88,Upper-Middle,95258.21,0.1657,0.5875,19.4,16.9,3,2,1,0.4598,1,0.879043,1,通过
+APP-100776,40,40-49,Male,Tier 2,South,Salaried,Master+,103316.67,Middle,50348.23,0.3901,0.6324,24.3,15.1,3,1,3,0.1121,1,0.320808,0,复核 / 拒绝
+APP-100779,59,50-65,Male,Tier 2,West,Salaried,Bachelor,62022.18,Low,33135.1,0.6988,0.494,35.1,35.0,0,2,1,0.3707,1,0.599254,1,通过
+APP-100784,42,40-49,Female,Tier 2,East,Contract,Bachelor,93237.6,Middle,13433.61,0.3578,0.3759,24.7,20.4,0,0,0,0.1791,1,0.837169,1,通过
+APP-100788,45,40-49,Male,Tier 1,West,Self-Employed,Bachelor,177448.95,Upper-Middle,102621.23,0.238,0.4194,26.5,29.3,1,2,2,0.1925,1,0.908698,1,通过
+APP-100790,25,21-29,Female,Tier 1,South,Contract,High School,89896.19,Middle,28927.38,0.2174,0.5687,1.0,0.0,4,1,0,0.2409,0,0.148079,0,复核 / 拒绝
+APP-100791,41,40-49,Male,Tier 1,East,Contract,Master+,113266.99,Middle,55633.94,0.1801,0.6391,22.9,19.2,3,2,2,0.01,0,0.413797,0,复核 / 拒绝
+APP-100800,21,21-29,Male,Tier 1,West,Contract,Bachelor,201654.28,Upper-Middle,80264.59,0.2975,0.312,6.7,0.0,2,2,2,0.2528,0,0.724744,1,通过
+APP-100803,62,50-65,Male,Tier 2,Central,Salaried,Bachelor,159197.93,Upper-Middle,83919.47,0.3947,0.4263,40.0,34.8,6,0,3,0.1513,1,0.907202,1,通过
+APP-100806,45,40-49,Male,Tier 2,West,Salaried,Bachelor,86187.96,Middle,31961.78,0.256,0.7523,21.5,28.0,0,0,1,0.1376,1,0.656719,1,通过
+APP-100813,33,30-39,Female,Tier 3,East,Self-Employed,Master+,126683.29,Middle,53200.92,0.5012,0.4675,19.6,1.3,3,1,3,0.0878,0,0.193549,0,复核 / 拒绝
+APP-100814,56,50-65,Female,Tier 1,Central,Self-Employed,Bachelor,120559.65,Middle,53067.11,0.7696,0.5142,40.0,35.0,2,2,4,0.4314,1,0.65959,1,通过
+APP-100815,58,50-65,Male,Tier 2,West,Salaried,Bachelor,99321.15,Middle,35151.54,0.644,0.5297,40.0,35.0,3,1,0,0.2251,1,0.747851,1,通过
+APP-100816,22,21-29,Male,Tier 2,South,Salaried,High School,151643.25,Upper-Middle,33245.81,0.1691,0.2428,7.2,0.6,2,1,2,0.2934,1,0.722321,1,通过
+APP-100828,59,50-65,Female,Tier 2,East,Salaried,High School,64799.1,Low,19048.07,0.4792,0.5496,40.0,35.0,1,1,3,0.2416,1,0.716853,1,通过
+APP-100834,59,50-65,Male,Tier 2,South,Self-Employed,Master+,109692.93,Middle,60555.75,0.1564,0.4407,40.0,35.0,2,2,1,0.2746,1,0.87998,1,通过
+APP-100842,61,50-65,Male,Tier 2,West,Contract,Bachelor,52557.96,Low,19150.37,0.5331,0.2863,40.0,35.0,2,6,4,0.3462,1,0.427468,0,复核 / 拒绝
+APP-100843,22,21-29,Female,Tier 1,South,Self-Employed,Bachelor,180567.57,Upper-Middle,48527.97,0.05,0.3031,3.3,9.5,1,1,0,0.2532,1,0.88038,1,通过
+APP-100852,64,50-65,Male,Tier 3,South,Self-Employed,Bachelor,119149.93,Middle,57988.05,0.6183,0.6733,40.0,35.0,2,1,1,0.2835,1,0.779521,1,通过
+APP-100853,31,30-39,Male,Tier 2,East,Salaried,Bachelor,63609.12,Low,15615.65,0.4774,0.9493,11.3,18.5,4,2,1,0.1717,0,0.072414,0,复核 / 拒绝
+APP-100854,33,30-39,Male,Tier 2,East,Salaried,Bachelor,87794.86,Middle,25223.01,0.4255,0.2648,13.5,12.1,2,2,0,0.0968,0,0.397699,0,复核 / 拒绝
+APP-100855,59,50-65,Male,Tier 1,East,Contract,Bachelor,176434.49,Upper-Middle,45353.48,0.1527,0.5699,37.9,33.9,2,1,2,0.564,1,0.989332,1,通过
+APP-100858,51,50-65,Female,Tier 1,Central,Contract,Bachelor,68354.46,Low,33949.12,0.3539,0.1412,29.1,28.9,1,2,1,0.2238,1,0.741592,1,通过
+APP-100860,64,50-65,Male,Tier 3,West,Contract,Bachelor,73022.19,Low,26729.26,0.1936,0.3154,40.0,35.0,2,1,1,0.2034,1,0.905599,1,通过
+APP-100865,52,50-65,Male,Tier 1,West,Salaried,Bachelor,145971.14,Upper-Middle,71031.25,0.371,0.2554,26.3,32.0,2,3,2,0.1639,1,0.837872,1,通过
+APP-100869,22,21-29,Female,Tier 2,South,Self-Employed,Bachelor,139294.54,Middle,52077.18,0.2793,0.5443,1.0,2.3,4,0,1,0.2078,0,0.323781,0,复核 / 拒绝
+APP-100870,41,40-49,Female,Tier 1,Central,Salaried,Bachelor,99991.14,Middle,38465.25,0.2025,0.1732,20.0,19.7,0,0,1,0.281,1,0.880282,1,通过
+APP-100871,30,30-39,Female,Tier 3,East,Self-Employed,Bachelor,90716.85,Middle,15776.35,0.5915,0.6138,12.5,4.9,5,5,2,0.01,0,0.02218,0,复核 / 拒绝
+APP-100873,26,21-29,Female,Tier 3,West,Self-Employed,Master+,117181.52,Middle,34475.81,0.2073,0.2462,2.7,2.8,2,4,2,0.2184,1,0.13756,0,复核 / 拒绝
+APP-100874,52,50-65,Female,Tier 1,East,Self-Employed,Master+,187287.27,Upper-Middle,46540.47,0.1996,0.1636,32.5,29.8,0,1,1,0.4121,1,0.985661,1,通过
+APP-100875,43,40-49,Female,Tier 2,West,Self-Employed,Master+,106219.23,Middle,59892.9,0.1649,0.5302,26.4,20.7,1,1,2,0.1631,1,0.583106,1,通过
+APP-100879,49,40-49,Female,Tier 1,Central,Self-Employed,Master+,73082.81,Low,30628.55,0.6981,0.8202,24.2,23.8,1,2,2,0.1316,1,0.058191,0,复核 / 拒绝
+APP-100882,41,40-49,Male,Tier 1,East,Salaried,Bachelor,173114.73,Upper-Middle,41985.72,0.0774,0.4655,20.2,14.5,3,1,5,0.2719,1,0.905095,1,通过
+APP-100884,57,50-65,Male,Tier 2,Central,Self-Employed,Master+,149831.79,Upper-Middle,37881.51,0.05,0.3691,40.0,35.0,0,2,0,0.0428,1,0.947349,1,通过
+APP-100885,54,50-65,Male,Tier 1,South,Salaried,Bachelor,125444.92,Middle,31970.33,0.4573,0.6735,33.3,24.6,1,2,1,0.1448,1,0.755757,1,通过
+APP-100892,44,40-49,Male,Tier 2,South,Contract,Master+,158597.52,Upper-Middle,46876.02,0.1905,0.6211,27.7,24.8,0,4,2,0.1037,1,0.765196,1,通过
+APP-100897,23,21-29,Male,Tier 1,South,Salaried,Bachelor,172046.94,Upper-Middle,36970.09,0.2318,0.7619,7.1,7.2,2,1,2,0.2992,1,0.664412,1,通过
+APP-100900,21,21-29,Male,Tier 3,Central,Self-Employed,High School,120406.47,Middle,35434.54,0.6459,0.3804,2.9,3.9,2,0,2,0.2212,0,0.12352,0,复核 / 拒绝
+APP-100902,30,30-39,Male,Tier 1,West,Salaried,Master+,116636.44,Middle,36545.83,0.6644,0.7058,5.5,0.0,5,3,2,0.1584,1,0.018227,0,复核 / 拒绝
+APP-100903,60,50-65,Male,Tier 1,South,Self-Employed,Bachelor,154225.44,Upper-Middle,81789.01,0.1196,0.37,30.9,35.0,1,2,0,0.3265,1,0.967155,1,通过
+APP-100905,52,50-65,Male,Tier 3,South,Self-Employed,High School,136217.14,Middle,21825.82,0.4855,0.3922,32.9,35.0,3,2,0,0.1627,1,0.793747,1,通过
+APP-100906,39,30-39,Female,Tier 3,West,Salaried,Master+,132893.76,Middle,52523.5,0.5023,0.5715,23.4,22.2,1,3,2,0.1314,0,0.378534,0,复核 / 拒绝
+APP-100912,37,30-39,Female,Tier 2,South,Salaried,High School,137930.14,Middle,58370.76,0.1883,0.4835,17.3,28.0,2,1,0,0.114,1,0.812593,1,通过
+APP-100913,65,50-65,Female,Tier 1,West,Self-Employed,Bachelor,161786.63,Upper-Middle,55921.48,0.1366,0.4713,40.0,35.0,2,2,2,0.2788,1,0.961465,1,通过
+APP-100916,45,40-49,Male,Tier 3,South,Contract,Bachelor,68496.67,Low,28426.07,0.6753,0.7189,28.8,15.5,3,3,3,0.207,0,0.130959,0,复核 / 拒绝
+APP-100921,46,40-49,Female,Tier 1,Central,Contract,Master+,81369.78,Middle,26993.83,0.3766,0.7089,29.4,27.0,1,1,5,0.3692,0,0.439856,0,复核 / 拒绝
+APP-100925,63,50-65,Male,Tier 1,East,Salaried,Bachelor,111179.21,Middle,27566.12,0.5535,0.418,37.3,35.0,0,2,3,0.1328,1,0.845441,1,通过
+APP-100929,47,40-49,Male,Tier 3,Central,Salaried,Bachelor,63452.42,Low,12000.0,0.8781,0.4338,28.7,25.7,4,4,1,0.0772,0,0.080912,0,复核 / 拒绝
+APP-100931,52,50-65,Male,Tier 1,Central,Salaried,Master+,170035.63,Upper-Middle,64551.71,0.0618,0.4155,31.2,30.4,3,1,0,0.3045,1,0.95295,1,通过
+APP-100932,32,30-39,Male,Tier 2,South,Contract,Master+,147045.71,Upper-Middle,29970.65,0.3922,0.1786,17.4,7.2,1,1,3,0.3984,1,0.775312,1,通过
+APP-100934,40,40-49,Male,Tier 3,East,Salaried,Bachelor,164685.35,Upper-Middle,47718.72,0.1478,0.7626,20.6,17.5,2,0,2,0.3402,1,0.901692,1,通过
+APP-100939,43,40-49,Male,Tier 2,South,Salaried,High School,86639.16,Middle,36720.84,0.6875,0.345,25.8,20.0,5,2,1,0.3798,0,0.326939,0,复核 / 拒绝
+APP-100940,52,50-65,Female,Tier 2,Central,Salaried,Bachelor,64324.98,Low,28996.32,0.5475,0.5197,28.9,26.5,1,4,3,0.1091,1,0.212972,0,复核 / 拒绝
+APP-100947,27,21-29,Male,Tier 2,West,Salaried,High School,112106.25,Middle,33419.45,0.3789,0.4239,1.0,12.7,1,1,1,0.1001,1,0.252855,0,复核 / 拒绝
+APP-100948,63,50-65,Female,Tier 2,South,Salaried,Bachelor,86685.37,Middle,49145.78,0.2008,0.2922,40.0,35.0,0,1,1,0.1241,1,0.950726,1,通过
+APP-100949,33,30-39,Male,Tier 2,South,Salaried,Bachelor,135547.77,Middle,52646.71,0.3445,0.382,13.2,10.4,0,3,2,0.2369,1,0.624799,1,通过
+APP-100950,25,21-29,Female,Tier 3,Central,Salaried,Master+,184772.04,Upper-Middle,40740.09,0.426,0.8493,2.9,12.0,6,3,2,0.1939,0,0.099056,0,复核 / 拒绝
+APP-100957,49,40-49,Female,Tier 2,East,Contract,Bachelor,75499.13,Low,14707.76,0.4665,0.6938,27.2,24.8,3,1,1,0.2532,1,0.479206,0,复核 / 拒绝
+APP-100958,64,50-65,Female,Tier 1,East,Self-Employed,Bachelor,165929.91,Upper-Middle,45580.98,0.0857,0.389,40.0,35.0,0,2,1,0.3,1,0.987143,1,通过
+APP-100959,39,30-39,Female,Tier 1,South,Salaried,High School,38530.8,Low,18654.08,0.3681,0.6079,19.9,12.6,2,0,2,0.3683,0,0.279067,0,复核 / 拒绝
+APP-100964,63,50-65,Male,Tier 2,West,Salaried,Bachelor,112706.41,Middle,34809.97,0.2941,0.2428,37.7,35.0,1,1,1,0.4154,1,0.965532,1,通过
+APP-100966,48,40-49,Female,Tier 1,South,Salaried,Bachelor,108734.74,Middle,45178.74,0.2677,0.1992,25.8,20.5,3,2,2,0.2627,1,0.81499,1,通过
+APP-100967,35,30-39,Male,Tier 2,South,Salaried,Bachelor,72842.85,Low,25319.17,0.1617,0.2835,11.0,11.4,0,0,1,0.2519,1,0.704596,1,通过
+APP-100968,62,50-65,Male,Tier 2,East,Self-Employed,Master+,174309.84,Upper-Middle,66397.94,0.05,0.5935,40.0,35.0,1,1,1,0.4603,1,0.981794,1,通过
+APP-100976,25,21-29,Male,Tier 3,East,Salaried,High School,81610.5,Middle,45258.81,0.4581,0.3661,4.7,3.8,3,0,0,0.4315,0,0.266419,0,复核 / 拒绝
+APP-100978,36,30-39,Female,Tier 2,East,Salaried,Master+,148847.92,Upper-Middle,51643.56,0.1895,0.2121,15.3,12.9,2,2,3,0.1261,1,0.700387,1,通过
+APP-100980,47,40-49,Female,Tier 1,Central,Salaried,Bachelor,128015.2,Middle,17676.18,0.4651,0.5784,20.5,23.6,2,2,1,0.2325,1,0.557473,1,通过
+APP-100981,52,50-65,Male,Tier 3,East,Salaried,Master+,124959.59,Middle,43189.29,0.1454,0.3266,25.6,31.5,0,2,0,0.358,1,0.926376,1,通过
+APP-100982,45,40-49,Female,Tier 1,East,Contract,High School,118802.83,Middle,28171.76,0.5251,0.6754,23.4,29.4,1,1,0,0.1127,1,0.595937,1,通过
+APP-100984,47,40-49,Male,Tier 3,South,Salaried,Master+,106253.51,Middle,54051.79,0.259,0.6101,29.6,19.5,2,1,0,0.4197,1,0.75505,1,通过
+APP-100989,56,50-65,Male,Tier 2,West,Self-Employed,Bachelor,90153.39,Middle,34076.92,0.3894,0.3017,33.8,35.0,0,3,0,0.3587,1,0.826507,1,通过
+APP-100991,45,40-49,Female,Tier 1,East,Salaried,High School,121062.91,Middle,25993.72,0.3541,0.3094,19.2,25.2,0,1,1,0.4948,1,0.886887,1,通过
+APP-100993,40,40-49,Female,Tier 1,West,Self-Employed,Master+,156918.14,Upper-Middle,66768.25,0.05,0.6386,19.3,27.0,1,1,4,0.1576,1,0.740936,1,通过
+APP-100994,44,40-49,Female,Tier 1,Central,Self-Employed,Master+,117276.79,Middle,41551.11,0.2433,0.4954,27.0,13.3,5,1,1,0.377,1,0.476141,0,复核 / 拒绝
+APP-100997,37,30-39,Male,Tier 2,East,Contract,Bachelor,104917.71,Middle,56336.88,0.3714,0.3904,16.0,17.9,5,0,1,0.1603,0,0.535708,1,通过
+APP-100999,44,40-49,Female,Tier 1,South,Salaried,Bachelor,105033.42,Middle,45871.73,0.5276,0.5234,24.0,27.3,1,1,2,0.1107,1,0.627532,1,通过
+APP-101005,62,50-65,Male,Tier 2,East,Salaried,Master+,166697.17,Upper-Middle,72318.81,0.5625,0.52,39.8,35.0,3,1,4,0.1191,1,0.845986,1,通过
+APP-101010,33,30-39,Male,Tier 2,West,Contract,Bachelor,97492.49,Middle,49108.78,0.3337,0.2731,14.5,7.1,2,0,2,0.0907,0,0.479901,0,复核 / 拒绝
+APP-101014,44,40-49,Male,Tier 2,South,Salaried,Bachelor,55115.96,Low,31233.43,0.4224,0.6603,33.9,18.3,2,1,3,0.3746,1,0.529651,1,通过
+APP-101021,24,21-29,Male,Tier 1,West,Self-Employed,High School,95698.63,Middle,42390.72,0.4852,0.3264,3.0,8.7,5,0,1,0.3258,0,0.13607,0,复核 / 拒绝
+APP-101024,57,50-65,Male,Tier 1,South,Self-Employed,Bachelor,146160.78,Upper-Middle,76103.11,0.55,0.7715,34.0,35.0,5,2,0,0.3091,1,0.680149,1,通过
+APP-101025,23,21-29,Female,Tier 1,South,Salaried,Bachelor,140350.51,Upper-Middle,63313.13,0.5412,0.7445,2.0,0.0,1,0,4,0.291,1,0.243812,0,复核 / 拒绝
+APP-101026,24,21-29,Male,Tier 2,Central,Salaried,Master+,104658.52,Middle,50228.68,0.1529,0.5682,9.9,6.2,2,2,3,0.1059,0,0.173669,0,复核 / 拒绝
+APP-101027,33,30-39,Female,Tier 1,South,Self-Employed,Bachelor,158605.49,Upper-Middle,44364.21,0.369,0.5954,14.8,10.7,2,1,1,0.2978,0,0.655436,1,通过
+APP-101036,61,50-65,Male,Tier 1,West,Salaried,Bachelor,145202.85,Upper-Middle,75442.49,0.529,0.5528,40.0,35.0,1,0,0,0.262,1,0.942679,1,通过
+APP-101037,21,21-29,Male,Tier 2,East,Salaried,Bachelor,56458.88,Low,26567.18,0.1741,0.875,5.8,0.0,3,1,2,0.3251,0,0.112423,0,复核 / 拒绝
+APP-101038,40,40-49,Female,Tier 1,South,Salaried,Master+,184152.23,Upper-Middle,32935.82,0.1274,0.8227,17.6,18.2,4,3,1,0.3395,1,0.685052,1,通过
+APP-101040,52,50-65,Male,Tier 2,Central,Salaried,Bachelor,119759.3,Middle,68491.81,0.5829,0.5004,30.9,26.2,5,2,2,0.2271,1,0.474913,0,复核 / 拒绝
+APP-101041,59,50-65,Male,Tier 1,East,Salaried,Bachelor,119864.7,Middle,28697.97,0.4229,0.5265,40.0,35.0,1,0,0,0.1304,1,0.942308,1,通过
+APP-101043,37,30-39,Female,Tier 3,East,Salaried,Bachelor,102103.6,Middle,36601.51,0.3337,0.8052,19.1,12.4,0,2,3,0.3537,1,0.475208,0,复核 / 拒绝
+APP-101048,51,50-65,Female,Tier 3,West,Salaried,High School,92472.25,Middle,45057.73,0.2558,0.2905,33.5,29.5,4,0,2,0.2641,1,0.83396,1,通过
+APP-101052,43,40-49,Female,Tier 1,West,Self-Employed,Master+,152269.23,Upper-Middle,69069.08,0.3452,0.3802,22.9,14.7,0,0,3,0.1724,1,0.722454,1,通过
+APP-101058,40,40-49,Male,Tier 2,East,Salaried,Bachelor,83642.92,Middle,36892.59,0.6715,0.3054,26.8,21.6,2,0,0,0.3725,1,0.712781,1,通过
+APP-101061,51,50-65,Female,Tier 2,East,Salaried,Bachelor,149068.93,Upper-Middle,61997.18,0.3233,0.3195,26.1,35.0,2,1,2,0.2753,1,0.944651,1,通过
+APP-101067,49,40-49,Male,Tier 2,West,Salaried,Bachelor,130117.66,Middle,30198.16,0.7107,0.9156,32.6,29.0,2,2,5,0.1914,1,0.38894,0,复核 / 拒绝
+APP-101070,51,50-65,Female,Tier 2,East,Self-Employed,Bachelor,175086.8,Upper-Middle,40514.17,0.2504,0.1717,30.6,22.6,2,0,0,0.2131,1,0.975288,1,通过
+APP-101071,30,30-39,Female,Tier 1,East,Contract,Bachelor,97414.69,Middle,26406.91,0.19,0.2365,11.6,9.1,1,5,0,0.196,1,0.444173,0,复核 / 拒绝
+APP-101075,28,21-29,Male,Tier 1,Central,Salaried,High School,81286.42,Middle,12352.15,0.1969,0.2219,9.8,1.3,0,1,0,0.0246,1,0.34886,0,复核 / 拒绝
+APP-101077,28,21-29,Female,Tier 1,Central,Salaried,High School,125668.58,Middle,57621.24,0.4098,0.6919,8.4,9.5,1,1,3,0.3168,1,0.259644,0,复核 / 拒绝
+APP-101079,58,50-65,Male,Tier 3,Central,Salaried,Bachelor,66174.95,Low,26488.46,0.3244,0.2614,37.2,32.4,2,1,2,0.3284,1,0.846098,1,通过
+APP-101084,30,30-39,Female,Tier 1,Central,Self-Employed,High School,112099.25,Middle,53218.55,0.2282,0.1284,11.4,10.5,1,1,2,0.1303,1,0.484363,0,复核 / 拒绝
+APP-101086,57,50-65,Male,Tier 1,South,Salaried,High School,87305.76,Middle,37274.87,0.4112,0.3168,39.0,35.0,2,2,4,0.1058,1,0.761054,1,通过
+APP-101092,58,50-65,Male,Tier 1,West,Salaried,High School,80951.82,Middle,21981.23,0.2161,0.4493,40.0,35.0,4,4,1,0.3387,1,0.718274,1,通过
+APP-101093,38,30-39,Female,Tier 2,East,Self-Employed,Master+,91899.06,Middle,35545.55,0.1201,0.4726,19.7,10.1,1,1,0,0.3614,1,0.588281,1,通过
+APP-101094,35,30-39,Male,Tier 1,Central,Salaried,Master+,143031.59,Upper-Middle,70297.23,0.7589,0.4812,14.9,11.1,3,5,4,0.2042,1,0.05789,0,复核 / 拒绝
+APP-101096,58,50-65,Male,Tier 1,Central,Self-Employed,High School,87461.82,Middle,27083.13,0.4398,0.511,40.0,30.3,3,1,1,0.1943,1,0.594112,1,通过
+APP-101097,54,50-65,Male,Tier 2,Central,Salaried,High School,96211.19,Middle,15532.59,0.2398,0.0878,39.4,30.7,1,3,0,0.1643,1,0.895502,1,通过
+APP-101101,42,40-49,Male,Tier 2,East,Self-Employed,Bachelor,182939.13,Upper-Middle,85287.05,0.3437,0.6186,12.9,12.1,0,3,4,0.4245,1,0.672388,1,通过
+APP-101103,27,21-29,Male,Tier 1,South,Salaried,Bachelor,171160.29,Upper-Middle,36883.69,0.3868,0.274,11.2,6.0,2,0,1,0.5125,1,0.897037,1,通过
+APP-101105,29,21-29,Male,Tier 3,Central,Salaried,Bachelor,124615.43,Middle,34201.03,0.1765,0.258,11.6,8.0,3,0,1,0.1755,0,0.690041,1,通过
+APP-101109,23,21-29,Female,Tier 1,South,Salaried,Master+,209725.85,Upper-Middle,84975.31,0.4434,0.4774,2.4,6.9,2,0,2,0.3246,0,0.679091,1,通过
+APP-101111,31,30-39,Female,Tier 3,South,Salaried,Bachelor,123162.24,Middle,38145.59,0.3739,0.4395,17.7,8.7,1,2,2,0.1077,1,0.5491,1,通过
+APP-101114,29,21-29,Male,Tier 2,East,Salaried,Master+,90997.73,Middle,51184.26,0.3673,0.7726,1.6,1.4,4,1,3,0.0467,0,0.033911,0,复核 / 拒绝
+APP-101119,43,40-49,Male,Tier 2,West,Contract,High School,98405.19,Middle,33742.9,0.2199,0.7797,23.0,29.7,2,0,3,0.0729,1,0.53567,1,通过
+APP-101124,58,50-65,Female,Tier 2,Central,Salaried,High School,165213.46,Upper-Middle,62072.62,0.3024,0.4149,40.0,29.4,1,4,3,0.2292,1,0.892883,1,通过
+APP-101128,46,40-49,Female,Tier 1,Central,Salaried,Bachelor,143099.06,Upper-Middle,61911.45,0.3597,0.4952,35.5,27.6,5,1,3,0.1303,1,0.79829,1,通过
+APP-101130,39,30-39,Male,Tier 1,Central,Salaried,Bachelor,137284.12,Middle,31209.05,0.0865,0.4464,20.4,17.0,2,2,1,0.2328,0,0.81364,1,通过
+APP-101132,56,50-65,Female,Tier 2,West,Self-Employed,Bachelor,213676.57,Upper-Middle,54450.57,0.1892,0.4043,25.5,23.6,1,1,1,0.2455,1,0.967855,1,通过
+APP-101133,55,50-65,Female,Tier 1,East,Salaried,Bachelor,121190.92,Middle,39773.93,0.0911,0.5303,32.0,26.2,1,3,0,0.4341,1,0.933751,1,通过
+APP-101140,60,50-65,Male,Tier 1,East,Salaried,Bachelor,185660.47,Upper-Middle,29930.77,0.5481,0.4025,40.0,34.4,3,2,3,0.3165,1,0.960664,1,通过
+APP-101142,62,50-65,Female,Tier 2,East,Salaried,Bachelor,140185.7,Upper-Middle,80401.76,0.4155,0.325,40.0,35.0,1,4,4,0.2393,1,0.907258,1,通过
+APP-101145,42,40-49,Male,Tier 2,West,Self-Employed,Bachelor,193079.54,Upper-Middle,52745.8,0.4857,0.4299,20.1,21.4,0,2,0,0.3325,1,0.874204,1,通过
+APP-101154,34,30-39,Male,Tier 2,Central,Salaried,Master+,114266.89,Middle,18337.72,0.1028,0.7197,11.0,10.7,2,1,1,0.1098,1,0.300075,0,复核 / 拒绝
+APP-101156,26,21-29,Male,Tier 3,West,Salaried,Bachelor,116951.15,Middle,45376.91,0.3079,0.8338,10.2,5.8,3,2,0,0.3185,0,0.241686,0,复核 / 拒绝
+APP-101158,38,30-39,Female,Tier 2,South,Salaried,Bachelor,156149.59,Upper-Middle,47775.22,0.4594,0.4828,18.5,19.9,4,0,0,0.4284,1,0.847941,1,通过
+APP-101159,36,30-39,Male,Tier 1,East,Self-Employed,Bachelor,170163.87,Upper-Middle,32749.18,0.1208,0.3185,14.6,17.8,2,1,1,0.3621,1,0.924368,1,通过
+APP-101160,47,40-49,Male,Tier 1,South,Salaried,Bachelor,97087.71,Middle,54944.02,0.341,0.8828,21.4,25.2,3,2,2,0.1697,1,0.348886,0,复核 / 拒绝
+APP-101162,59,50-65,Female,Tier 1,East,Contract,Master+,103617.57,Middle,47701.19,0.1879,0.5593,40.0,35.0,3,2,2,0.0494,1,0.776451,1,通过
+APP-101171,49,40-49,Female,Tier 1,East,Salaried,Bachelor,205154.21,Upper-Middle,96171.99,0.3436,0.6484,27.5,19.1,1,1,3,0.2848,1,0.938482,1,通过
+APP-101175,36,30-39,Male,Tier 1,East,Contract,High School,96879.48,Middle,49845.9,0.246,0.1187,16.7,21.1,1,2,2,0.4182,1,0.781329,1,通过
+APP-101178,32,30-39,Male,Tier 2,South,Self-Employed,Master+,146422.04,Upper-Middle,84567.87,0.0745,0.4451,10.4,4.1,2,1,0,0.2429,1,0.578703,1,通过
+APP-101183,41,40-49,Female,Tier 1,East,Salaried,Master+,166775.34,Upper-Middle,83880.54,0.6195,0.3457,26.9,21.5,2,2,0,0.2516,1,0.757321,1,通过
+APP-101184,39,30-39,Male,Tier 2,East,Contract,Bachelor,82223.35,Middle,18780.46,0.3079,0.2299,19.5,22.7,2,0,1,0.2246,1,0.785993,1,通过
+APP-101185,34,30-39,Male,Tier 1,Central,Salaried,Bachelor,122431.88,Middle,16888.46,0.0985,0.6713,13.5,12.3,1,0,2,0.1147,1,0.638312,1,通过
+APP-101189,21,21-29,Male,Tier 1,West,Self-Employed,Bachelor,181456.33,Upper-Middle,51310.3,0.3743,0.575,1.0,0.0,2,2,1,0.4859,0,0.435482,0,复核 / 拒绝
+APP-101190,39,30-39,Male,Tier 3,West,Contract,Master+,78158.17,Low,22559.55,0.5501,0.4251,14.0,20.6,3,1,4,0.1303,1,0.127322,0,复核 / 拒绝
+APP-101193,52,50-65,Male,Tier 3,East,Salaried,High School,53746.95,Low,12000.0,0.2457,0.2411,29.8,21.6,3,1,3,0.0984,1,0.576669,1,通过
+APP-101195,49,40-49,Male,Tier 3,South,Salaried,High School,66611.93,Low,15434.37,0.7309,0.3704,26.8,32.6,1,4,4,0.2389,0,0.249987,0,复核 / 拒绝
+APP-101198,57,50-65,Male,Tier 2,Central,Self-Employed,Master+,183692.49,Upper-Middle,22760.47,0.1704,0.5286,36.4,35.0,2,1,3,0.3895,1,0.955516,1,通过
+APP-101201,42,40-49,Male,Tier 2,Central,Contract,Master+,89236.39,Middle,28259.87,0.3964,0.3265,21.4,23.1,3,3,1,0.1294,0,0.269396,0,复核 / 拒绝
+APP-101205,61,50-65,Male,Tier 1,Central,Salaried,Master+,235719.27,High,118966.35,0.0739,0.5119,40.0,35.0,4,1,0,0.364,1,0.98931,1,通过
+APP-101207,53,50-65,Female,Tier 1,West,Salaried,Bachelor,149308.85,Upper-Middle,55826.01,0.0946,0.1302,33.8,25.4,1,0,1,0.2685,1,0.985502,1,通过
+APP-101213,60,50-65,Male,Tier 1,West,Contract,High School,117852.76,Middle,47419.33,0.491,0.2073,40.0,35.0,4,0,1,0.1633,0,0.886013,1,通过
+APP-101221,45,40-49,Male,Tier 1,West,Salaried,High School,106122.53,Middle,58483.72,0.1815,0.5743,24.3,19.2,3,1,0,0.3014,0,0.66165,1,通过
+APP-101222,64,50-65,Male,Tier 1,Central,Contract,High School,83701.1,Middle,13117.68,0.4465,0.5188,40.0,35.0,1,0,1,0.3119,1,0.831913,1,通过
+APP-101223,50,50-65,Male,Tier 3,Central,Salaried,High School,103695.01,Middle,57191.43,0.3608,0.3907,29.3,21.0,4,0,1,0.3849,1,0.715819,1,通过
+APP-101225,64,50-65,Female,Tier 1,Central,Salaried,Bachelor,156753.62,Upper-Middle,30213.38,0.2258,0.3108,40.0,35.0,2,5,1,0.2563,1,0.938516,1,通过
+APP-101228,27,21-29,Female,Tier 3,Central,Salaried,Master+,81515.04,Middle,19132.07,0.3854,0.1776,8.5,0.0,1,0,4,0.21,1,0.217042,0,复核 / 拒绝
+APP-101232,64,50-65,Female,Tier 1,Central,Contract,High School,89059.85,Middle,17667.83,0.4493,0.4151,40.0,35.0,1,1,3,0.2138,1,0.783706,1,通过
+APP-101239,22,21-29,Male,Tier 1,East,Salaried,High School,187889.57,Upper-Middle,108099.09,0.1313,0.6178,4.3,8.0,1,1,0,0.2258,1,0.751245,1,通过
+APP-101247,41,40-49,Female,Tier 2,Central,Salaried,Bachelor,83141.88,Middle,32343.53,0.3399,0.2345,14.2,28.1,1,2,1,0.3363,0,0.63046,1,通过
+APP-101250,31,30-39,Female,Tier 1,Central,Self-Employed,Bachelor,69831.35,Low,35087.46,0.4309,0.4301,5.5,14.9,7,2,3,0.3614,0,0.05709,0,复核 / 拒绝
+APP-101251,39,30-39,Male,Tier 2,South,Self-Employed,High School,128857.85,Middle,53168.58,0.3691,0.6473,19.4,16.4,4,2,1,0.3953,1,0.415115,0,复核 / 拒绝
+APP-101255,24,21-29,Female,Tier 2,South,Salaried,High School,66711.91,Low,21990.5,0.2473,0.9259,1.0,4.6,0,2,1,0.5114,0,0.122184,0,复核 / 拒绝
+APP-101256,30,30-39,Male,Tier 2,West,Salaried,Bachelor,159292.08,Upper-Middle,43127.86,0.4241,0.4346,8.8,9.6,3,2,2,0.2661,1,0.490843,0,复核 / 拒绝
+APP-101258,45,40-49,Male,Tier 2,South,Salaried,Master+,152531.07,Upper-Middle,36855.18,0.1306,0.2362,24.8,23.1,0,2,0,0.2346,1,0.939949,1,通过
+APP-101271,25,21-29,Male,Tier 3,Central,Salaried,Bachelor,136490.44,Middle,28866.92,0.2337,0.2661,11.5,0.1,4,5,1,0.4462,0,0.395717,0,复核 / 拒绝
+APP-101272,62,50-65,Female,Tier 3,Central,Salaried,Master+,110417.56,Middle,59241.07,0.5277,0.5375,40.0,35.0,3,0,3,0.3008,1,0.736445,1,通过
+APP-101279,59,50-65,Male,Tier 1,East,Self-Employed,High School,120357.01,Middle,36002.69,0.4041,0.4997,40.0,35.0,1,0,2,0.2155,1,0.902687,1,通过
+APP-101282,38,30-39,Male,Tier 1,Central,Self-Employed,Bachelor,162226.17,Upper-Middle,74099.58,0.0898,0.5742,16.8,10.0,1,0,0,0.3158,1,0.844756,1,通过
+APP-101287,31,30-39,Female,Tier 1,West,Self-Employed,Bachelor,152138.65,Upper-Middle,61282.26,0.2398,0.5897,10.2,0.3,2,2,0,0.2308,1,0.402955,0,复核 / 拒绝
+APP-101290,31,30-39,Male,Tier 1,West,Salaried,Bachelor,135209.19,Middle,32191.03,0.4291,0.409,8.2,6.6,1,1,3,0.3043,0,0.500776,1,通过
+APP-101299,22,21-29,Female,Tier 3,East,Self-Employed,Bachelor,100387.71,Middle,41074.44,0.3423,0.3689,7.1,0.0,2,1,2,0.5227,0,0.397192,0,复核 / 拒绝
+APP-101303,61,50-65,Male,Tier 1,East,Salaried,Bachelor,130062.23,Middle,39768.96,0.3152,0.1029,40.0,35.0,1,1,1,0.291,1,0.983058,1,通过
+APP-101312,56,50-65,Male,Tier 1,East,Self-Employed,Bachelor,147982.96,Upper-Middle,31164.1,0.3434,0.4221,33.9,35.0,1,4,1,0.1878,1,0.881419,1,通过
+APP-101317,47,40-49,Female,Tier 1,South,Contract,Bachelor,127852.67,Middle,62456.87,0.2674,0.1924,37.1,23.4,2,1,0,0.4506,1,0.97218,1,通过
+APP-101318,41,40-49,Male,Tier 1,West,Salaried,Master+,94305.12,Middle,30648.29,0.0794,0.3368,15.5,17.8,2,1,4,0.2392,1,0.551504,1,通过
+APP-101322,45,40-49,Male,Tier 2,East,Salaried,Bachelor,79125.09,Low,35216.03,0.5978,0.3725,25.6,30.5,3,2,2,0.2331,1,0.500359,1,通过
+APP-101324,59,50-65,Male,Tier 3,East,Salaried,Bachelor,40587.48,Low,16984.66,0.3301,0.4586,38.0,35.0,2,0,1,0.3131,1,0.838375,1,通过
+APP-101326,51,50-65,Male,Tier 2,West,Salaried,Bachelor,93998.32,Middle,52878.66,0.0549,0.2685,29.9,21.9,6,1,0,0.1808,1,0.806805,1,通过
+APP-101328,51,50-65,Female,Tier 1,East,Self-Employed,High School,108982.88,Middle,39830.6,0.2058,0.4387,33.4,34.8,4,1,0,0.1983,1,0.838446,1,通过
+APP-101329,36,30-39,Male,Tier 2,Central,Self-Employed,Bachelor,94062.09,Middle,40450.6,0.1554,0.4893,17.1,24.1,0,2,2,0.2536,1,0.588497,1,通过
+APP-101330,41,40-49,Female,Tier 1,East,Salaried,High School,68757.26,Low,16745.98,0.3598,0.2099,22.7,23.6,1,1,0,0.4277,1,0.771071,1,通过
+APP-101333,57,50-65,Female,Tier 1,West,Contract,Bachelor,155342.24,Upper-Middle,46814.19,0.3163,0.6256,40.0,32.2,1,3,0,0.0326,1,0.896735,1,通过
+APP-101336,49,40-49,Female,Tier 3,East,Self-Employed,High School,49270.27,Low,21650.55,0.4175,0.3782,30.4,33.2,2,2,1,0.2497,1,0.479823,0,复核 / 拒绝
+APP-101346,59,50-65,Female,Tier 2,East,Salaried,Master+,109904.85,Middle,24459.53,0.6231,0.8206,40.0,35.0,2,3,3,0.1968,1,0.454688,0,复核 / 拒绝
+APP-101349,47,40-49,Male,Tier 3,South,Salaried,Bachelor,84428.48,Middle,37852.88,0.4047,0.4937,23.0,29.2,1,1,2,0.0813,1,0.616986,1,通过
+APP-101366,34,30-39,Female,Tier 2,East,Contract,Bachelor,114235.89,Middle,18050.76,0.3385,0.3442,10.8,10.1,1,1,1,0.247,1,0.638014,1,通过
+APP-101367,41,40-49,Male,Tier 2,South,Salaried,Bachelor,165147.86,Upper-Middle,55338.05,0.2007,0.3449,27.9,19.0,3,0,2,0.2705,1,0.957318,1,通过
+APP-101369,49,40-49,Male,Tier 2,West,Salaried,Master+,126355.17,Middle,50166.2,0.3737,0.2892,28.0,24.8,1,0,0,0.1818,1,0.845057,1,通过
+APP-101373,39,30-39,Male,Tier 2,East,Salaried,Bachelor,91024.97,Middle,44317.41,0.1032,0.2011,21.3,14.8,2,2,1,0.3376,1,0.822338,1,通过
+APP-101379,45,40-49,Female,Tier 3,West,Salaried,Bachelor,84289.98,Middle,36695.16,0.349,0.7821,28.8,26.0,4,2,3,0.3074,1,0.405086,0,复核 / 拒绝
+APP-101382,36,30-39,Male,Tier 1,West,Salaried,Master+,187067.63,Upper-Middle,28325.01,0.143,0.3103,17.7,16.1,2,1,4,0.2824,1,0.888867,1,通过
+APP-101384,38,30-39,Male,Tier 3,East,Salaried,High School,90230.55,Middle,12894.97,0.1012,0.7402,19.5,15.9,2,0,2,0.3031,1,0.62776,1,通过
+APP-101387,35,30-39,Female,Tier 1,West,Self-Employed,Bachelor,77647.27,Low,12000.0,0.3415,0.3378,16.1,12.9,2,4,1,0.2534,1,0.223334,0,复核 / 拒绝
+APP-101394,30,30-39,Female,Tier 1,South,Salaried,Bachelor,110063.31,Middle,40178.53,0.2768,0.1679,14.9,2.0,1,1,2,0.353,1,0.74377,1,通过
+APP-101397,50,50-65,Male,Tier 2,Central,Salaried,Bachelor,106154.41,Middle,32746.07,0.488,0.7163,28.4,33.1,3,2,0,0.1664,0,0.509052,1,通过
+APP-101402,34,30-39,Male,Tier 2,Central,Salaried,High School,84103.04,Middle,26903.03,0.3616,0.3249,13.5,2.8,3,3,0,0.1443,1,0.13788,0,复核 / 拒绝
+APP-101406,36,30-39,Female,Tier 1,West,Salaried,High School,110291.86,Middle,24338.11,0.1239,0.4282,14.9,12.9,0,1,2,0.245,1,0.683218,1,通过
+APP-101407,60,50-65,Male,Tier 2,South,Self-Employed,Bachelor,239794.04,High,137780.26,0.5282,0.2178,40.0,35.0,2,0,2,0.481,1,0.994313,1,通过
+APP-101408,21,21-29,Female,Tier 2,East,Salaried,Master+,82212.82,Middle,29630.88,0.3051,0.4381,2.5,0.0,1,1,1,0.2521,1,0.177638,0,复核 / 拒绝
+APP-101413,56,50-65,Female,Tier 1,West,Salaried,Bachelor,94609.38,Middle,28390.67,0.2817,0.4578,36.4,35.0,1,0,5,0.2898,1,0.90722,1,通过
+APP-101421,65,50-65,Female,Tier 2,East,Salaried,Master+,105507.33,Middle,40218.03,0.3278,0.2,40.0,35.0,2,3,2,0.3364,1,0.887789,1,通过
+APP-101422,47,40-49,Female,Tier 3,West,Contract,High School,63889.04,Low,27860.07,0.2224,0.3926,19.6,27.4,4,1,1,0.2089,0,0.438776,0,复核 / 拒绝
+APP-101430,42,40-49,Male,Tier 2,West,Contract,Master+,119281.77,Middle,50983.9,0.4092,0.3786,26.4,19.6,1,4,5,0.2259,0,0.404652,0,复核 / 拒绝
+APP-101434,35,30-39,Female,Tier 1,East,Salaried,High School,109798.09,Middle,34131.89,0.1045,0.2312,12.0,17.7,0,1,3,0.3119,1,0.817205,1,通过
+APP-101436,40,40-49,Female,Tier 1,Central,Salaried,Bachelor,129787.75,Middle,52693.91,0.4843,0.2155,22.9,25.0,3,3,1,0.1311,1,0.616026,1,通过
+APP-101439,63,50-65,Male,Tier 2,Central,Salaried,Bachelor,96764.02,Middle,39417.34,0.324,0.5834,40.0,35.0,3,0,0,0.2951,1,0.886163,1,通过
+APP-101447,64,50-65,Female,Tier 1,West,Self-Employed,Bachelor,80705.57,Middle,24554.82,0.263,0.2079,40.0,35.0,4,1,6,0.1979,1,0.80114,1,通过
+APP-101461,35,30-39,Female,Tier 1,South,Salaried,High School,92933.37,Middle,35021.41,0.3166,0.4286,16.4,12.9,0,0,0,0.2409,1,0.654784,1,通过
+APP-101464,59,50-65,Male,Tier 1,East,Self-Employed,High School,146350.7,Upper-Middle,54424.84,0.323,0.5012,39.0,33.9,3,0,3,0.1411,1,0.905088,1,通过
+APP-101465,26,21-29,Female,Tier 2,East,Salaried,High School,184858.08,Upper-Middle,57738.72,0.0788,0.1687,4.6,5.9,1,1,1,0.2635,1,0.895264,1,通过
+APP-101467,38,30-39,Male,Tier 1,West,Salaried,Bachelor,114599.4,Middle,65009.76,0.1703,0.5116,16.1,18.5,3,0,1,0.4233,1,0.773117,1,通过
+APP-101468,55,50-65,Female,Tier 1,South,Salaried,Bachelor,124462.78,Middle,17928.44,0.05,0.8655,36.3,30.3,3,0,2,0.3115,1,0.937576,1,通过
+APP-101473,30,30-39,Female,Tier 1,Central,Self-Employed,Master+,114528.06,Middle,51154.3,0.6089,0.6997,15.2,6.0,1,1,2,0.01,1,0.068299,0,复核 / 拒绝
+APP-101481,21,21-29,Female,Tier 3,Central,Self-Employed,High School,146979.83,Upper-Middle,54545.24,0.7842,0.149,5.2,0.9,3,0,2,0.2739,1,0.191824,0,复核 / 拒绝
+APP-101482,34,30-39,Male,Tier 1,Central,Salaried,High School,63969.03,Low,22862.98,0.4006,0.5844,8.9,13.4,2,2,4,0.1723,0,0.072096,0,复核 / 拒绝
+APP-101483,26,21-29,Female,Tier 1,East,Salaried,Master+,115152.12,Middle,27655.94,0.4285,0.5306,7.7,16.0,1,2,3,0.1394,0,0.239581,0,复核 / 拒绝
+APP-101484,39,30-39,Female,Tier 2,West,Self-Employed,Bachelor,174243.94,Upper-Middle,59882.03,0.2781,0.5928,11.0,21.8,1,4,1,0.2845,1,0.595779,1,通过
+APP-101488,25,21-29,Male,Tier 2,East,Salaried,Bachelor,156467.24,Upper-Middle,87427.13,0.05,0.0773,1.0,0.0,1,0,4,0.18,1,0.824647,1,通过
+APP-101495,40,40-49,Male,Tier 2,South,Self-Employed,High School,177458.4,Upper-Middle,74272.42,0.2368,0.1511,15.5,14.8,1,1,0,0.216,1,0.893519,1,通过
+APP-101497,56,50-65,Female,Tier 1,South,Salaried,Bachelor,149946.45,Upper-Middle,31114.69,0.2641,0.5738,36.7,34.5,2,3,2,0.0341,1,0.899406,1,通过
+APP-101498,42,40-49,Male,Tier 1,East,Salaried,Bachelor,185888.94,Upper-Middle,101946.1,0.4117,0.5617,20.1,27.2,2,1,6,0.2086,0,0.841721,1,通过
+APP-101499,58,50-65,Female,Tier 3,West,Contract,Bachelor,132464.03,Middle,43253.81,0.1614,0.2744,40.0,32.1,0,3,1,0.2985,1,0.96892,1,通过
+APP-101500,44,40-49,Female,Tier 2,West,Self-Employed,Master+,224220.39,High,28451.19,0.2638,0.182,26.2,23.3,1,3,2,0.2835,1,0.948616,1,通过
+APP-101504,47,40-49,Male,Tier 2,Central,Self-Employed,Master+,125572.51,Middle,39645.59,0.6772,0.5209,26.3,28.4,3,4,3,0.2065,1,0.165609,0,复核 / 拒绝
+APP-101506,62,50-65,Male,Tier 2,East,Contract,High School,129971.5,Middle,42020.52,0.1106,0.3106,40.0,35.0,0,1,2,0.1292,1,0.974185,1,通过
+APP-101512,54,50-65,Female,Tier 1,East,Salaried,Bachelor,175858.45,Upper-Middle,62074.38,0.1343,0.5436,32.3,28.7,1,0,1,0.1285,1,0.977921,1,通过
+APP-101515,62,50-65,Male,Tier 1,East,Salaried,High School,55909.63,Low,15728.26,0.5591,0.6716,40.0,35.0,0,2,2,0.1958,1,0.541754,1,通过
+APP-101523,27,21-29,Female,Tier 3,West,Salaried,High School,68354.5,Low,25829.7,0.5145,0.5623,7.1,4.8,4,4,2,0.4063,0,0.035364,0,复核 / 拒绝
+APP-101524,48,40-49,Male,Tier 1,South,Salaried,Bachelor,108645.51,Middle,50985.54,0.269,0.1032,28.2,27.4,0,0,2,0.2244,1,0.953994,1,通过
+APP-101527,27,21-29,Male,Tier 2,West,Salaried,High School,89793.74,Middle,12000.0,0.1922,0.4928,3.5,8.9,4,1,2,0.0783,1,0.155167,0,复核 / 拒绝
+APP-101528,21,21-29,Female,Tier 1,East,Salaried,Bachelor,110909.62,Middle,46467.55,0.5818,0.3574,1.0,1.4,3,0,3,0.2844,0,0.223208,0,复核 / 拒绝
+APP-101532,62,50-65,Male,Tier 3,Central,Salaried,Bachelor,60852.15,Low,15089.01,0.4777,0.3319,40.0,35.0,0,0,4,0.3272,1,0.853322,1,通过
+APP-101539,48,40-49,Female,Tier 2,East,Salaried,High School,97314.77,Middle,37746.95,0.2374,0.4073,28.9,27.6,1,2,2,0.3041,1,0.815843,1,通过
+APP-101544,31,30-39,Male,Tier 2,South,Salaried,High School,88225.55,Middle,15182.05,0.598,0.9754,11.2,2.3,1,2,2,0.1485,0,0.046837,0,复核 / 拒绝
+APP-101545,47,40-49,Male,Tier 2,South,Self-Employed,Bachelor,123634.49,Middle,51415.89,0.7449,0.492,20.5,26.3,4,2,3,0.388,1,0.352829,0,复核 / 拒绝
+APP-101546,51,50-65,Male,Tier 3,East,Self-Employed,Master+,57455.65,Low,15940.21,0.2939,0.5008,33.4,23.2,0,0,0,0.1569,1,0.627485,1,通过
+APP-101550,33,30-39,Male,Tier 2,East,Salaried,Master+,117045.0,Middle,45524.14,0.108,0.2057,5.0,19.9,2,0,1,0.2159,1,0.72893,1,通过
+APP-101551,59,50-65,Male,Tier 2,West,Salaried,Bachelor,129128.06,Middle,41286.69,0.0872,0.322,31.6,35.0,1,1,2,0.3313,1,0.969361,1,通过
+APP-101554,41,40-49,Female,Tier 1,East,Contract,Bachelor,57644.84,Low,13843.14,0.4636,0.491,24.7,20.7,2,2,3,0.0507,1,0.287276,0,复核 / 拒绝
+APP-101555,28,21-29,Female,Tier 2,South,Salaried,High School,130514.53,Middle,50866.46,0.4865,0.1713,1.9,17.3,2,3,1,0.224,0,0.364942,0,复核 / 拒绝
+APP-101560,34,30-39,Female,Tier 2,East,Salaried,Bachelor,94521.47,Middle,26604.13,0.2852,0.204,13.9,7.6,0,0,1,0.1092,1,0.70912,1,通过
+APP-101561,32,30-39,Male,Tier 1,South,Salaried,Bachelor,193978.62,Upper-Middle,104214.65,0.485,0.2957,11.2,13.4,2,1,0,0.1317,1,0.812636,1,通过
+APP-101563,62,50-65,Female,Tier 2,East,Contract,High School,66207.5,Low,21918.8,0.3703,0.6794,37.5,35.0,2,0,1,0.2418,1,0.740814,1,通过
+APP-101564,46,40-49,Female,Tier 1,Central,Self-Employed,High School,125938.13,Middle,52637.65,0.2535,0.4306,31.3,27.6,1,1,2,0.0155,1,0.748156,1,通过
+APP-101570,24,21-29,Female,Tier 1,South,Self-Employed,High School,148377.32,Upper-Middle,52312.29,0.1296,0.3905,3.3,9.9,2,0,1,0.2465,1,0.659672,1,通过
+APP-101576,45,40-49,Female,Tier 2,West,Salaried,Master+,173075.4,Upper-Middle,95566.05,0.5067,0.7619,31.2,27.0,1,2,4,0.382,1,0.728591,1,通过
+APP-101582,44,40-49,Female,Tier 1,East,Salaried,High School,133396.93,Middle,63297.39,0.5162,0.4696,24.1,21.4,0,3,1,0.2638,1,0.651365,1,通过
+APP-101583,39,30-39,Male,Tier 1,South,Salaried,High School,63365.17,Low,22294.62,0.6238,0.8121,15.0,11.9,4,2,4,0.1838,0,0.035895,0,复核 / 拒绝
+APP-101586,58,50-65,Male,Tier 2,East,Salaried,Master+,179280.09,Upper-Middle,98828.22,0.4548,0.6013,40.0,30.3,3,2,1,0.3579,1,0.90664,1,通过
+APP-101589,22,21-29,Female,Tier 1,Central,Self-Employed,Master+,256040.71,High,73023.8,0.1432,0.6926,3.3,2.1,2,1,2,0.3377,1,0.728789,1,通过
+APP-101590,54,50-65,Male,Tier 1,West,Self-Employed,Bachelor,156252.75,Upper-Middle,29822.92,0.6171,0.6903,40.0,35.0,4,3,0,0.3755,1,0.769483,1,通过
+APP-101591,36,30-39,Female,Tier 1,East,Contract,Bachelor,149848.46,Upper-Middle,80842.44,0.1201,0.4513,16.3,9.2,3,0,1,0.154,1,0.823219,1,通过
+APP-101594,52,50-65,Female,Tier 1,East,Salaried,High School,123501.2,Middle,49736.18,0.1436,0.1328,30.1,28.7,1,3,1,0.4888,1,0.953775,1,通过
+APP-101597,53,50-65,Female,Tier 2,East,Salaried,Master+,154106.32,Upper-Middle,38877.51,0.4819,0.4626,34.5,35.0,0,2,0,0.2691,1,0.918335,1,通过
+APP-101599,52,50-65,Female,Tier 1,South,Self-Employed,Bachelor,184204.62,Upper-Middle,36712.81,0.5376,0.3256,33.3,31.8,1,1,1,0.5938,1,0.977939,1,通过
+APP-101600,34,30-39,Female,Tier 3,Central,Salaried,Bachelor,94712.87,Middle,21451.87,0.5027,0.6953,16.1,8.4,4,0,1,0.3537,0,0.249364,0,复核 / 拒绝
+APP-101603,35,30-39,Female,Tier 2,Central,Self-Employed,High School,100203.28,Middle,25191.81,0.1848,0.2493,14.8,9.1,1,1,2,0.2444,1,0.498459,0,复核 / 拒绝
+APP-101609,26,21-29,Female,Tier 3,South,Self-Employed,Bachelor,151497.21,Upper-Middle,64622.45,0.405,0.2839,11.4,12.6,3,0,4,0.1643,1,0.625255,1,通过
+APP-101611,27,21-29,Male,Tier 1,East,Salaried,Master+,184778.59,Upper-Middle,96055.33,0.3885,0.586,2.6,6.3,2,1,2,0.3076,1,0.458585,0,复核 / 拒绝
+APP-101612,51,50-65,Female,Tier 1,East,Salaried,High School,221820.75,High,32123.19,0.2686,0.3864,29.9,34.1,3,3,1,0.3766,1,0.97777,1,通过
+APP-101614,23,21-29,Female,Tier 3,South,Salaried,Bachelor,100920.28,Middle,39407.44,0.2941,0.2754,2.1,0.0,0,3,3,0.3332,1,0.333784,0,复核 / 拒绝
+APP-101618,26,21-29,Male,Tier 3,South,Salaried,High School,83982.64,Middle,23167.79,0.6253,0.4181,1.0,7.7,3,2,1,0.2004,0,0.068218,0,复核 / 拒绝
+APP-101621,21,21-29,Female,Tier 3,East,Salaried,High School,67972.14,Low,16233.16,0.3449,0.4343,5.0,0.0,3,3,2,0.3632,0,0.097307,0,复核 / 拒绝
+APP-101622,62,50-65,Female,Tier 1,East,Salaried,High School,122892.19,Middle,63815.74,0.2783,0.6084,39.8,35.0,1,2,2,0.1219,1,0.873264,1,通过
+APP-101627,47,40-49,Female,Tier 2,South,Salaried,High School,110620.84,Middle,14283.01,0.4034,0.3756,32.9,31.3,1,2,3,0.1984,1,0.822017,1,通过
+APP-101638,29,21-29,Female,Tier 2,South,Salaried,Master+,186516.07,Upper-Middle,37874.07,0.1715,0.4568,14.8,8.2,3,1,3,0.373,1,0.826776,1,通过
+APP-101639,33,30-39,Female,Tier 3,South,Salaried,Bachelor,121168.61,Middle,45670.07,0.2158,0.2323,18.0,8.8,2,1,4,0.2478,1,0.771555,1,通过
+APP-101640,53,50-65,Female,Tier 2,Central,Self-Employed,Bachelor,182849.36,Upper-Middle,96240.67,0.4174,0.2771,34.0,35.0,2,1,2,0.4133,1,0.962638,1,通过
+APP-101641,23,21-29,Male,Tier 1,West,Contract,Master+,169419.83,Upper-Middle,39266.82,0.4143,0.3045,11.7,2.9,2,3,2,0.2025,1,0.406907,0,复核 / 拒绝
+APP-101644,26,21-29,Male,Tier 2,Central,Self-Employed,Bachelor,208129.62,Upper-Middle,114369.16,0.1327,0.7313,3.9,0.0,2,0,1,0.2456,1,0.638672,1,通过
+APP-101646,36,30-39,Male,Tier 1,South,Salaried,High School,65222.03,Low,13905.92,0.4044,0.7117,13.0,22.3,1,1,2,0.1887,1,0.229256,0,复核 / 拒绝
+APP-101648,64,50-65,Male,Tier 2,West,Contract,Master+,116154.44,Middle,28986.21,0.4615,0.3499,40.0,35.0,2,2,4,0.1256,1,0.747408,1,通过
+APP-101655,31,30-39,Male,Tier 2,East,Salaried,Master+,94393.83,Middle,37343.54,0.3065,0.7576,12.2,0.5,3,1,3,0.227,0,0.125644,0,复核 / 拒绝
+APP-101666,54,50-65,Female,Tier 1,West,Salaried,Bachelor,132337.45,Middle,30416.39,0.1655,0.3973,35.9,35.0,2,1,1,0.1468,1,0.954187,1,通过
+APP-101667,51,50-65,Male,Tier 3,East,Salaried,Master+,83874.18,Middle,41918.74,0.3799,0.3211,31.2,34.1,0,0,2,0.1544,1,0.826219,1,通过
+APP-101677,39,30-39,Male,Tier 3,Central,Self-Employed,High School,116983.61,Middle,41253.68,0.1618,0.7638,20.6,19.2,3,2,1,0.2478,1,0.375124,0,复核 / 拒绝
+APP-101684,37,30-39,Male,Tier 2,South,Salaried,Master+,183716.4,Upper-Middle,27343.45,0.1116,0.2262,20.4,16.9,0,1,1,0.3399,1,0.967266,1,通过
+APP-101686,40,40-49,Female,Tier 3,East,Salaried,Bachelor,135802.76,Middle,52955.02,0.1769,0.5076,21.9,19.6,1,1,1,0.3499,1,0.902704,1,通过
+APP-101688,63,50-65,Female,Tier 3,East,Contract,Bachelor,40864.78,Low,12000.0,0.4718,0.3602,37.0,35.0,2,1,0,0.308,0,0.762644,1,通过
+APP-101691,61,50-65,Female,Tier 3,Central,Salaried,Bachelor,108639.1,Middle,28565.65,0.4298,0.4098,39.6,35.0,1,3,1,0.4114,1,0.8829,1,通过
+APP-101692,50,50-65,Male,Tier 3,South,Contract,Bachelor,107429.48,Middle,31778.08,0.6258,0.6629,36.1,32.8,1,0,2,0.1826,1,0.794593,1,通过
+APP-101698,37,30-39,Male,Tier 2,East,Salaried,High School,147165.67,Upper-Middle,35029.78,0.3118,0.5964,21.2,7.3,6,1,1,0.1289,0,0.473854,0,复核 / 拒绝
+APP-101701,29,21-29,Male,Tier 2,South,Contract,High School,61021.1,Low,13046.47,0.4834,0.4447,9.4,7.1,2,3,3,0.1019,0,0.063751,0,复核 / 拒绝
+APP-101702,51,50-65,Female,Tier 2,West,Self-Employed,High School,97910.4,Middle,33868.81,0.5142,0.5732,23.7,35.0,1,0,1,0.378,1,0.624464,1,通过
+APP-101703,29,21-29,Male,Tier 1,East,Salaried,Bachelor,152386.17,Upper-Middle,31608.31,0.319,0.2487,12.1,11.6,0,1,2,0.01,1,0.794999,1,通过
+APP-101705,59,50-65,Female,Tier 2,South,Self-Employed,Bachelor,161359.65,Upper-Middle,25590.41,0.4704,0.7842,34.4,31.7,7,1,2,0.2413,1,0.715604,1,通过
+APP-101707,62,50-65,Female,Tier 2,East,Salaried,Bachelor,159866.85,Upper-Middle,61588.86,0.1991,0.2294,40.0,35.0,1,1,0,0.01,1,0.985132,1,通过
+APP-101708,31,30-39,Female,Tier 1,East,Salaried,Master+,96410.04,Middle,36812.92,0.1036,0.6767,11.9,10.9,4,1,0,0.136,0,0.286549,0,复核 / 拒绝
+APP-101709,30,30-39,Male,Tier 1,West,Self-Employed,Master+,246233.16,High,51042.09,0.7517,0.4759,18.3,13.6,0,0,1,0.2353,1,0.823844,1,通过
+APP-101711,42,40-49,Male,Tier 1,East,Self-Employed,Bachelor,228013.77,High,108455.06,0.1806,0.3389,19.5,23.2,2,4,2,0.2989,1,0.936575,1,通过
+APP-101715,60,50-65,Male,Tier 3,West,Contract,Bachelor,52439.97,Low,20431.8,0.6284,0.2539,40.0,35.0,2,0,2,0.271,1,0.759702,1,通过
+APP-101721,54,50-65,Male,Tier 1,East,Salaried,Bachelor,130006.6,Middle,42115.73,0.294,0.3163,33.2,29.8,2,1,1,0.1988,1,0.940735,1,通过
+APP-101723,53,50-65,Male,Tier 1,East,Self-Employed,Master+,210586.56,Upper-Middle,103433.0,0.5431,0.4808,33.0,25.2,3,0,4,0.2514,1,0.885464,1,通过
+APP-101724,45,40-49,Male,Tier 2,South,Salaried,High School,113337.88,Middle,23850.71,0.2618,0.2429,19.6,31.8,1,1,0,0.1765,1,0.86853,1,通过
+APP-101725,56,50-65,Male,Tier 1,West,Salaried,High School,120970.85,Middle,21974.27,0.4587,0.8409,35.0,31.7,1,0,1,0.2593,1,0.780132,1,通过
+APP-101727,46,40-49,Male,Tier 2,West,Salaried,Bachelor,141387.15,Upper-Middle,70076.77,0.4955,0.6745,26.7,16.1,1,1,2,0.2894,1,0.682512,1,通过
+APP-101730,56,50-65,Male,Tier 1,Central,Contract,High School,125227.28,Middle,66120.84,0.7058,0.364,34.3,32.0,2,2,2,0.0177,0,0.530447,1,通过
+APP-101735,56,50-65,Female,Tier 3,East,Self-Employed,Bachelor,147429.27,Upper-Middle,20535.58,0.2316,0.2567,40.0,33.5,0,0,1,0.0572,1,0.981853,1,通过
+APP-101738,21,21-29,Female,Tier 1,South,Contract,Bachelor,113839.8,Middle,49370.23,0.43,0.7066,6.9,0.0,2,0,2,0.0803,1,0.206745,0,复核 / 拒绝
+APP-101743,22,21-29,Male,Tier 1,West,Salaried,High School,140923.87,Upper-Middle,78528.69,0.3795,0.2677,1.0,0.0,0,1,1,0.2102,1,0.401324,0,复核 / 拒绝
+APP-101750,62,50-65,Male,Tier 1,Central,Salaried,Bachelor,130113.47,Middle,62162.78,0.5042,0.8245,40.0,35.0,1,1,2,0.3261,0,0.835987,1,通过
+APP-101751,60,50-65,Male,Tier 2,West,Salaried,Bachelor,95936.16,Middle,27363.34,0.5214,0.2537,40.0,35.0,0,0,5,0.066,1,0.882379,1,通过
+APP-101755,35,30-39,Male,Tier 1,South,Self-Employed,Bachelor,198427.39,Upper-Middle,49911.22,0.2544,0.1253,14.6,12.7,1,2,2,0.2706,0,0.923723,1,通过
+APP-101760,38,30-39,Female,Tier 1,West,Salaried,Bachelor,107011.52,Middle,54565.37,0.3385,0.7936,20.8,8.8,2,0,4,0.2572,0,0.406583,0,复核 / 拒绝
+APP-101761,39,30-39,Male,Tier 2,South,Self-Employed,Bachelor,190220.71,Upper-Middle,32627.24,0.286,0.4082,22.5,15.0,1,0,2,0.2906,1,0.945142,1,通过
+APP-101763,48,40-49,Male,Tier 1,Central,Salaried,High School,166452.91,Upper-Middle,29045.77,0.3105,0.7048,29.3,24.2,1,2,1,0.2014,1,0.812021,1,通过
+APP-101764,46,40-49,Female,Tier 1,East,Contract,High School,89783.88,Middle,16821.93,0.4923,0.2367,27.4,20.4,0,2,2,0.1776,1,0.645872,1,通过
+APP-101765,63,50-65,Male,Tier 3,East,Salaried,High School,48200.5,Low,12000.0,0.6861,0.8344,40.0,35.0,5,2,4,0.3016,0,0.19088,0,复核 / 拒绝
+APP-101769,29,21-29,Female,Tier 2,South,Contract,High School,91496.34,Middle,48666.07,0.2671,0.5944,4.2,6.6,3,1,1,0.3107,0,0.211339,0,复核 / 拒绝
+APP-101779,51,50-65,Female,Tier 3,South,Salaried,Bachelor,37223.25,Low,12000.0,0.2427,0.3462,31.8,33.1,4,1,0,0.1921,1,0.710374,1,通过
+APP-101785,31,30-39,Male,Tier 2,West,Salaried,Bachelor,120546.16,Middle,55858.41,0.5829,0.6364,17.1,3.2,2,4,3,0.0556,0,0.095376,0,复核 / 拒绝
+APP-101786,29,21-29,Male,Tier 1,Central,Self-Employed,Master+,158403.49,Upper-Middle,68888.39,0.3943,0.4162,12.6,8.5,2,1,2,0.164,1,0.359158,0,复核 / 拒绝
+APP-101792,36,30-39,Male,Tier 2,West,Salaried,High School,89265.62,Middle,25600.88,0.5545,0.8244,13.8,9.2,0,1,3,0.01,1,0.08688,0,复核 / 拒绝
+APP-101797,29,21-29,Male,Tier 2,West,Salaried,Bachelor,108906.98,Middle,18640.72,0.6727,0.2437,6.6,7.9,0,1,2,0.474,0,0.429117,0,复核 / 拒绝
+APP-101799,44,40-49,Female,Tier 2,South,Salaried,High School,74712.59,Low,40978.2,0.6366,0.7757,23.9,20.9,1,1,2,0.2721,1,0.243417,0,复核 / 拒绝
+APP-101800,23,21-29,Male,Tier 1,Central,Contract,High School,107096.12,Middle,39517.56,0.2008,0.3356,6.6,1.8,2,2,2,0.2888,1,0.295052,0,复核 / 拒绝
+APP-101804,26,21-29,Male,Tier 2,West,Self-Employed,Bachelor,140665.59,Upper-Middle,25500.44,0.0942,0.4928,8.4,2.5,1,1,0,0.2806,1,0.645851,1,通过
+APP-101808,25,21-29,Female,Tier 2,South,Self-Employed,Bachelor,118215.02,Middle,49203.52,0.5033,0.7064,3.3,7.6,2,0,5,0.3662,0,0.191448,0,复核 / 拒绝
+APP-101818,27,21-29,Male,Tier 1,East,Salaried,High School,138880.29,Middle,18517.55,0.5029,0.2342,4.3,3.2,4,3,1,0.2961,1,0.259587,0,复核 / 拒绝
+APP-101824,55,50-65,Male,Tier 1,West,Self-Employed,High School,99962.79,Middle,46366.44,0.342,0.2677,33.3,30.9,2,2,1,0.1279,1,0.700894,1,通过
+APP-101825,61,50-65,Male,Tier 1,Central,Self-Employed,Master+,182648.2,Upper-Middle,59137.98,0.5989,0.594,38.1,32.4,1,3,1,0.2456,1,0.757675,1,通过
+APP-101827,65,50-65,Male,Tier 2,East,Salaried,Bachelor,121244.54,Middle,30630.32,0.4369,0.3754,40.0,35.0,0,2,0,0.1924,1,0.9422,1,通过
+APP-101835,27,21-29,Female,Tier 3,West,Self-Employed,Bachelor,94458.43,Middle,52564.71,0.1477,0.386,9.5,6.8,3,2,0,0.3681,1,0.373952,0,复核 / 拒绝
+APP-101836,63,50-65,Female,Tier 2,West,Salaried,Bachelor,96504.45,Middle,19055.1,0.529,0.7381,40.0,35.0,3,1,2,0.01,1,0.59463,1,通过
+APP-101837,34,30-39,Female,Tier 1,East,Contract,High School,46604.57,Low,13421.87,0.2915,0.5705,14.9,4.1,1,0,1,0.0908,1,0.200419,0,复核 / 拒绝
+APP-101839,45,40-49,Male,Tier 2,East,Salaried,Master+,152559.87,Upper-Middle,38136.15,0.2545,0.1554,24.3,12.0,1,0,1,0.1899,1,0.912581,1,通过
+APP-101843,59,50-65,Male,Tier 1,West,Salaried,Bachelor,195649.71,Upper-Middle,98940.79,0.05,0.2248,40.0,35.0,1,2,2,0.4193,1,0.995088,1,通过
+APP-101844,54,50-65,Female,Tier 2,East,Self-Employed,Bachelor,115315.31,Middle,20426.82,0.1444,0.2233,34.3,35.0,1,1,0,0.1207,1,0.958801,1,通过
+APP-101846,39,30-39,Female,Tier 3,East,Salaried,High School,80790.02,Middle,12000.0,0.3415,0.8029,15.2,12.8,0,2,0,0.4249,1,0.340645,0,复核 / 拒绝
+APP-101851,32,30-39,Female,Tier 1,East,Self-Employed,High School,31141.39,Low,12000.0,0.2843,0.7771,14.3,14.3,2,1,1,0.1023,0,0.078311,0,复核 / 拒绝
+APP-101852,41,40-49,Male,Tier 3,South,Contract,Bachelor,92015.73,Middle,50324.31,0.2502,0.4068,21.9,16.3,1,2,2,0.2717,1,0.676241,1,通过
+APP-101861,34,30-39,Female,Tier 2,East,Salaried,High School,140395.08,Upper-Middle,43404.36,0.05,0.5237,5.8,5.7,1,0,0,0.1352,1,0.690999,1,通过
+APP-101863,37,30-39,Male,Tier 2,South,Salaried,High School,44320.77,Low,14210.47,0.5151,0.5745,16.3,9.7,3,2,1,0.2961,1,0.095829,0,复核 / 拒绝
+APP-101868,22,21-29,Female,Tier 2,Central,Contract,Bachelor,105800.11,Middle,60663.3,0.0645,0.7531,1.0,0.0,2,0,4,0.2811,0,0.242434,0,复核 / 拒绝
+APP-101873,63,50-65,Female,Tier 2,East,Salaried,Master+,37902.53,Low,20026.66,0.8626,0.7555,40.0,35.0,6,0,5,0.086,0,0.088597,0,复核 / 拒绝
+APP-101876,31,30-39,Male,Tier 2,Central,Salaried,Bachelor,143463.96,Upper-Middle,29533.76,0.2764,0.4957,11.8,7.2,2,1,4,0.4225,1,0.626759,1,通过
+APP-101880,38,30-39,Female,Tier 2,South,Salaried,Bachelor,132752.64,Middle,25581.95,0.05,0.3129,16.0,7.8,0,1,1,0.0578,1,0.858909,1,通过
+APP-101885,29,21-29,Male,Tier 2,Central,Salaried,Master+,192827.76,Upper-Middle,59279.88,0.7,0.6097,12.0,6.8,4,1,1,0.1903,1,0.254429,0,复核 / 拒绝
+APP-101889,41,40-49,Female,Tier 2,Central,Salaried,Master+,137820.76,Middle,19306.6,0.6755,0.6257,17.0,16.5,3,2,1,0.0984,1,0.157211,0,复核 / 拒绝
+APP-101892,60,50-65,Male,Tier 3,East,Self-Employed,High School,96110.32,Middle,30553.66,0.5276,0.6167,40.0,35.0,1,0,2,0.1045,1,0.727138,1,通过
+APP-101898,54,50-65,Male,Tier 2,West,Salaried,Bachelor,164989.44,Upper-Middle,22613.02,0.3392,0.4344,35.2,22.0,3,3,1,0.2125,1,0.883501,1,通过
+APP-101899,36,30-39,Female,Tier 1,East,Salaried,High School,113940.43,Middle,16831.21,0.3292,0.6418,16.8,18.3,2,1,1,0.2247,1,0.535907,1,通过
+APP-101901,44,40-49,Male,Tier 2,Central,Salaried,Bachelor,161772.33,Upper-Middle,19514.42,0.3124,0.5466,22.9,27.1,1,1,6,0.3074,1,0.86458,1,通过
+APP-101908,22,21-29,Male,Tier 1,East,Salaried,Master+,83324.33,Middle,44095.32,0.2978,0.288,1.0,8.2,5,1,2,0.4586,0,0.202717,0,复核 / 拒绝
+APP-101909,63,50-65,Female,Tier 2,Central,Salaried,High School,164186.05,Upper-Middle,81840.63,0.3959,0.2842,40.0,35.0,3,1,1,0.1484,1,0.938495,1,通过
+APP-101914,35,30-39,Male,Tier 1,Central,Salaried,Bachelor,87512.38,Middle,34261.09,0.2109,0.281,15.9,10.7,0,1,1,0.2228,1,0.642096,1,通过
+APP-101916,33,30-39,Female,Tier 1,South,Salaried,High School,101528.7,Middle,16520.41,0.5833,0.7919,3.2,5.3,3,0,3,0.2093,0,0.076647,0,复核 / 拒绝
+APP-101919,44,40-49,Male,Tier 3,Central,Salaried,High School,59154.61,Low,30790.79,0.4487,0.3678,29.2,13.1,1,0,4,0.188,1,0.391866,0,复核 / 拒绝
+APP-101921,45,40-49,Male,Tier 3,South,Self-Employed,High School,67094.81,Low,17487.0,0.3882,0.5411,23.4,21.4,1,1,3,0.1618,1,0.329622,0,复核 / 拒绝
+APP-101927,26,21-29,Female,Tier 2,South,Self-Employed,Bachelor,120760.37,Middle,66686.43,0.4457,0.4598,5.9,3.7,3,2,1,0.1231,0,0.165048,0,复核 / 拒绝
+APP-101928,29,21-29,Female,Tier 2,Central,Salaried,High School,83388.35,Middle,27264.71,0.7841,0.4481,5.8,5.4,1,3,2,0.3068,1,0.042066,0,复核 / 拒绝
+APP-101929,63,50-65,Male,Tier 1,Central,Salaried,Master+,113744.1,Middle,54748.73,0.2768,0.2541,40.0,35.0,0,2,2,0.2433,1,0.907952,1,通过
+APP-101936,37,30-39,Male,Tier 1,Central,Self-Employed,High School,120104.1,Middle,43507.59,0.1842,0.3604,17.9,7.9,1,1,2,0.1964,1,0.538735,1,通过
+APP-101939,30,30-39,Female,Tier 3,West,Contract,Bachelor,60936.53,Low,28040.19,0.3067,0.7365,4.9,15.3,5,2,2,0.1848,0,0.060747,0,复核 / 拒绝
+APP-101946,28,21-29,Male,Tier 1,South,Salaried,Master+,186955.37,Upper-Middle,55906.1,0.1169,0.1103,8.3,0.0,1,1,1,0.4826,1,0.914328,1,通过
+APP-101947,62,50-65,Female,Tier 3,East,Salaried,Master+,102597.9,Middle,14172.9,0.1726,0.0887,39.9,35.0,1,4,2,0.0879,1,0.897809,1,通过
+APP-101958,50,50-65,Female,Tier 1,South,Self-Employed,Bachelor,149232.58,Upper-Middle,76031.01,0.1507,0.3497,35.9,26.7,1,1,1,0.3216,1,0.970475,1,通过
+APP-101966,37,30-39,Female,Tier 3,West,Salaried,Master+,143934.82,Upper-Middle,49283.11,0.2528,0.2175,22.2,18.3,1,1,1,0.4062,1,0.886347,1,通过
+APP-101969,27,21-29,Female,Tier 1,West,Salaried,Bachelor,219302.79,Upper-Middle,95236.07,0.2734,0.5945,8.5,11.6,1,3,1,0.4653,1,0.841245,1,通过
+APP-101973,36,30-39,Male,Tier 3,West,Salaried,High School,73350.28,Low,12000.0,0.2991,0.4118,22.8,15.4,0,1,4,0.261,0,0.522426,1,通过
+APP-101977,36,30-39,Female,Tier 1,East,Salaried,Bachelor,141876.38,Upper-Middle,31676.08,0.3616,0.3756,12.8,10.6,6,2,3,0.1869,1,0.432755,0,复核 / 拒绝
+APP-101978,23,21-29,Male,Tier 3,West,Self-Employed,High School,50975.58,Low,20986.42,0.7222,0.8457,6.5,4.6,4,3,2,0.2028,0,0.00519,0,复核 / 拒绝
+APP-101980,50,50-65,Female,Tier 1,East,Salaried,Bachelor,100496.64,Middle,18866.33,0.3205,0.1897,31.5,24.1,2,2,1,0.01,1,0.819906,1,通过
+APP-101983,54,50-65,Female,Tier 3,South,Contract,Bachelor,62937.09,Low,12000.0,0.4032,0.6074,28.3,34.2,1,2,3,0.3749,0,0.634307,1,通过
+APP-101984,49,40-49,Female,Tier 1,West,Salaried,Bachelor,109647.43,Middle,33298.09,0.1948,0.1803,35.6,26.7,1,3,0,0.3798,1,0.941669,1,通过
+APP-101985,56,50-65,Female,Tier 3,East,Salaried,High School,87817.15,Middle,42691.48,0.8197,0.4611,31.6,30.3,4,3,2,0.2228,0,0.247517,0,复核 / 拒绝
+APP-101988,30,30-39,Female,Tier 3,South,Self-Employed,High School,64016.78,Low,35009.46,0.3943,0.4387,9.1,7.2,1,3,0,0.1399,1,0.09065,0,复核 / 拒绝
+APP-101993,49,40-49,Female,Tier 3,Central,Self-Employed,High School,84402.91,Middle,48022.57,0.3964,0.6327,33.9,25.5,2,0,2,0.1139,1,0.460609,0,复核 / 拒绝
+APP-101997,65,50-65,Male,Tier 3,East,Self-Employed,High School,71659.19,Low,23527.33,0.3638,0.7627,40.0,35.0,2,0,1,0.2595,1,0.699918,1,通过
+APP-101999,33,30-39,Female,Tier 3,East,Salaried,High School,67731.47,Low,12224.64,0.3811,0.3063,11.3,9.5,1,2,2,0.3147,0,0.295215,0,复核 / 拒绝
+APP-102001,23,21-29,Male,Tier 1,East,Salaried,High School,124795.0,Middle,21575.83,0.4482,0.2276,1.0,0.0,1,1,2,0.2896,1,0.373337,0,复核 / 拒绝
+APP-102002,38,30-39,Female,Tier 2,South,Self-Employed,Bachelor,199872.09,Upper-Middle,74977.85,0.4143,0.7973,14.5,8.5,3,0,1,0.165,0,0.636893,1,通过
+APP-102003,41,40-49,Female,Tier 2,West,Salaried,High School,58686.12,Low,26905.55,0.6589,0.498,22.4,24.3,0,1,2,0.2845,1,0.28551,0,复核 / 拒绝
+APP-102005,26,21-29,Male,Tier 2,East,Salaried,High School,82696.54,Middle,47366.57,0.4246,0.4345,7.6,4.4,1,1,1,0.2699,0,0.23755,0,复核 / 拒绝
+APP-102006,40,40-49,Female,Tier 1,South,Self-Employed,Bachelor,168934.67,Upper-Middle,83413.56,0.3327,0.4007,21.9,19.3,1,2,2,0.4419,1,0.885582,1,通过
+APP-102007,27,21-29,Female,Tier 2,East,Salaried,Bachelor,178452.33,Upper-Middle,25430.71,0.4863,0.1978,3.0,6.5,2,1,3,0.3261,0,0.72396,1,通过
+APP-102008,56,50-65,Male,Tier 1,South,Contract,High School,107358.04,Middle,35220.82,0.0959,0.3333,31.9,30.7,2,2,2,0.206,1,0.891993,1,通过
+APP-102010,43,40-49,Female,Tier 1,Central,Salaried,Bachelor,165631.37,Upper-Middle,68401.41,0.0884,0.3098,20.1,18.9,0,2,3,0.5238,1,0.950436,1,通过
+APP-102011,38,30-39,Male,Tier 3,East,Self-Employed,High School,88787.67,Middle,17042.23,0.5891,0.408,14.7,27.3,2,2,1,0.105,1,0.226627,0,复核 / 拒绝
+APP-102017,53,50-65,Male,Tier 2,East,Salaried,Bachelor,64460.72,Low,37139.69,0.4102,0.607,36.3,30.0,3,1,0,0.2468,1,0.688893,1,通过
+APP-102018,53,50-65,Male,Tier 1,South,Self-Employed,Bachelor,149245.29,Upper-Middle,33719.43,0.4466,0.2946,35.3,30.9,2,1,3,0.151,1,0.914457,1,通过
+APP-102025,42,40-49,Male,Tier 1,Central,Salaried,Master+,162711.39,Upper-Middle,58767.87,0.4227,0.6576,29.1,18.1,3,1,1,0.5611,1,0.779846,1,通过
+APP-102030,46,40-49,Male,Tier 3,Central,Salaried,Bachelor,124125.63,Middle,64096.37,0.6203,0.6908,33.2,22.6,1,2,3,0.2464,1,0.542007,1,通过
+APP-102033,51,50-65,Female,Tier 3,Central,Salaried,High School,95432.18,Middle,46399.58,0.5065,0.561,31.9,28.7,1,2,1,0.3287,0,0.583995,1,通过
+APP-102038,65,50-65,Female,Tier 3,Central,Salaried,Bachelor,110392.02,Middle,59325.29,0.5099,0.3288,40.0,35.0,2,1,2,0.2962,1,0.881477,1,通过
+APP-102039,41,40-49,Female,Tier 2,East,Salaried,Master+,50046.71,Low,12000.0,0.4958,0.7133,15.8,24.1,3,2,0,0.1749,0,0.095055,0,复核 / 拒绝
+APP-102040,34,30-39,Female,Tier 3,South,Contract,Bachelor,49653.93,Low,12000.0,0.3092,0.2564,15.4,6.6,0,1,1,0.0305,1,0.376025,0,复核 / 拒绝
+APP-102045,65,50-65,Male,Tier 2,Central,Salaried,High School,159235.21,Upper-Middle,90397.58,0.3737,0.3996,40.0,35.0,2,0,3,0.3,1,0.951992,1,通过
+APP-102049,50,50-65,Female,Tier 1,Central,Contract,Bachelor,53356.11,Low,13926.0,0.5248,0.5823,29.7,30.7,0,2,2,0.1781,0,0.392132,0,复核 / 拒绝
+APP-102050,28,21-29,Male,Tier 1,South,Salaried,Bachelor,81314.53,Middle,13334.96,0.5444,0.3924,8.6,0.0,0,1,2,0.2161,1,0.239314,0,复核 / 拒绝
+APP-102052,37,30-39,Female,Tier 2,East,Salaried,Master+,135353.5,Middle,43487.59,0.396,0.5837,18.3,19.9,2,3,3,0.2884,1,0.439902,0,复核 / 拒绝
+APP-102054,53,50-65,Male,Tier 2,South,Salaried,Bachelor,81318.98,Middle,12000.0,0.332,0.5085,36.8,33.9,1,1,0,0.2027,1,0.88348,1,通过
+APP-102057,54,50-65,Female,Tier 3,South,Salaried,High School,135675.19,Middle,21353.11,0.494,0.9469,32.0,31.8,6,1,3,0.4267,0,0.594195,1,通过
+APP-102061,46,40-49,Male,Tier 1,Central,Salaried,Bachelor,193080.41,Upper-Middle,102319.16,0.0697,0.3315,20.5,29.9,0,1,1,0.4084,1,0.982663,1,通过
+APP-102062,27,21-29,Male,Tier 2,East,Salaried,High School,35883.78,Low,12000.0,0.3346,0.568,4.4,5.1,1,1,2,0.2771,0,0.095252,0,复核 / 拒绝
+APP-102064,47,40-49,Female,Tier 2,East,Salaried,High School,83682.9,Middle,38988.22,0.6961,0.3054,30.6,31.9,3,1,0,0.1724,1,0.571451,1,通过
+APP-102065,43,40-49,Female,Tier 3,Central,Salaried,Bachelor,80090.55,Middle,30839.45,0.4345,0.341,26.8,20.6,3,0,4,0.291,1,0.594143,1,通过
+APP-102070,29,21-29,Female,Tier 2,East,Contract,High School,99662.69,Middle,22236.42,0.0528,0.5917,8.7,10.2,1,1,1,0.1361,0,0.481525,0,复核 / 拒绝
+APP-102074,52,50-65,Male,Tier 1,West,Salaried,Bachelor,164571.52,Upper-Middle,68290.48,0.251,0.341,32.5,21.0,1,1,6,0.1884,1,0.929699,1,通过
+APP-102079,26,21-29,Female,Tier 3,Central,Salaried,Bachelor,123902.25,Middle,22072.88,0.2924,0.8002,5.2,8.4,1,1,4,0.2463,1,0.268249,0,复核 / 拒绝
+APP-102082,35,30-39,Female,Tier 1,East,Salaried,Bachelor,130675.6,Middle,52962.97,0.1544,0.7681,17.3,7.8,4,1,0,0.1992,1,0.564612,1,通过
+APP-102086,53,50-65,Male,Tier 3,West,Salaried,High School,96918.5,Middle,50728.75,0.1396,0.4855,32.5,26.5,3,1,2,0.01,1,0.69937,1,通过
+APP-102088,34,30-39,Female,Tier 2,Central,Salaried,Bachelor,163302.73,Upper-Middle,26025.33,0.1078,0.3833,8.7,12.5,2,2,2,0.3301,1,0.787001,1,通过
+APP-102096,63,50-65,Male,Tier 3,South,Self-Employed,Master+,122859.11,Middle,25974.24,0.3971,0.32,40.0,35.0,2,2,1,0.1445,1,0.840191,1,通过
+APP-102099,32,30-39,Female,Tier 3,East,Salaried,Bachelor,96608.38,Middle,36783.0,0.1219,0.194,1.1,11.4,1,1,1,0.2646,1,0.643703,1,通过
+APP-102100,62,50-65,Female,Tier 3,West,Salaried,Bachelor,128363.77,Middle,25428.18,0.0947,0.1304,40.0,30.7,1,0,0,0.2883,1,0.98938,1,通过
+APP-102105,33,30-39,Female,Tier 3,West,Salaried,Bachelor,111755.71,Middle,42384.76,0.4213,0.6132,20.2,12.1,3,0,3,0.01,1,0.365838,0,复核 / 拒绝
+APP-102111,51,50-65,Female,Tier 1,West,Self-Employed,High School,129620.02,Middle,74395.08,0.5564,0.4839,30.6,28.1,3,2,1,0.0675,0,0.450463,0,复核 / 拒绝
+APP-102113,61,50-65,Male,Tier 2,Central,Salaried,Master+,76858.95,Low,44220.83,0.2411,0.1346,39.8,35.0,1,1,3,0.01,1,0.822011,1,通过
+APP-102118,45,40-49,Female,Tier 1,Central,Self-Employed,Bachelor,174475.55,Upper-Middle,94618.82,0.3849,0.2066,23.5,24.1,1,3,1,0.3262,1,0.864173,1,通过
+APP-102119,52,50-65,Female,Tier 1,East,Contract,Bachelor,108780.28,Middle,29222.17,0.2643,0.5524,30.0,30.4,1,2,3,0.1858,1,0.820051,1,通过
+APP-102121,63,50-65,Female,Tier 1,Central,Salaried,Bachelor,129605.72,Middle,47949.35,0.2099,0.5512,40.0,35.0,3,2,2,0.36,1,0.922268,1,通过
+APP-102129,35,30-39,Male,Tier 1,Central,Self-Employed,Master+,229944.7,High,88404.43,0.4995,0.9127,20.3,9.1,2,1,3,0.4602,1,0.599877,1,通过
+APP-102130,53,50-65,Female,Tier 1,Central,Salaried,High School,126072.79,Middle,26029.37,0.2052,0.1965,35.9,25.9,1,2,0,0.1606,1,0.920612,1,通过
+APP-102132,44,40-49,Male,Tier 3,East,Self-Employed,High School,102270.89,Middle,25568.09,0.4443,0.6971,28.4,18.9,2,5,3,0.0277,0,0.142798,0,复核 / 拒绝
+APP-102134,40,40-49,Female,Tier 2,East,Contract,Bachelor,57829.61,Low,26176.81,0.7908,0.6308,19.7,12.4,5,2,0,0.171,0,0.058731,0,复核 / 拒绝
+APP-102135,51,50-65,Male,Tier 1,Central,Salaried,Bachelor,89987.4,Middle,15595.1,0.294,0.5648,31.5,22.1,1,0,0,0.0463,0,0.736714,1,通过
+APP-102136,45,40-49,Male,Tier 1,West,Salaried,High School,65358.46,Low,27684.08,0.5618,0.3626,27.3,25.5,1,4,1,0.0951,1,0.235518,0,复核 / 拒绝
+APP-102139,39,30-39,Female,Tier 1,South,Salaried,Master+,80346.51,Middle,24318.02,0.449,0.5472,20.5,19.5,0,0,1,0.2621,0,0.505063,1,通过
+APP-102142,64,50-65,Male,Tier 2,Central,Contract,Bachelor,64991.16,Low,34993.08,0.6676,0.3839,40.0,35.0,2,1,1,0.3267,1,0.680852,1,通过
+APP-102143,48,40-49,Female,Tier 3,South,Salaried,High School,66455.74,Low,18600.17,0.7222,0.6159,27.8,18.5,0,0,2,0.2524,1,0.35024,0,复核 / 拒绝
+APP-102146,28,21-29,Female,Tier 1,Central,Salaried,High School,109428.16,Middle,19621.57,0.0641,0.4952,8.6,7.2,4,1,0,0.2334,1,0.397993,0,复核 / 拒绝
+APP-102148,59,50-65,Male,Tier 2,West,Salaried,Bachelor,101147.14,Middle,17138.77,0.1618,0.2949,38.8,35.0,0,2,1,0.1769,1,0.950261,1,通过
+APP-102152,59,50-65,Male,Tier 1,South,Salaried,Bachelor,190163.73,Upper-Middle,34107.29,0.2355,0.2108,40.0,35.0,0,1,1,0.3523,1,0.99606,1,通过
+APP-102155,43,40-49,Male,Tier 3,West,Salaried,Bachelor,86462.54,Middle,19186.13,0.5142,0.533,21.2,19.6,2,1,2,0.2374,1,0.403637,0,复核 / 拒绝
+APP-102157,49,40-49,Female,Tier 2,South,Salaried,Bachelor,105773.07,Middle,33160.88,0.1153,0.4533,30.8,25.5,1,0,1,0.2289,1,0.939022,1,通过
+APP-102160,57,50-65,Male,Tier 3,South,Self-Employed,Master+,99973.24,Middle,47742.61,0.0684,0.2227,30.6,35.0,2,0,2,0.0882,1,0.887961,1,通过
+APP-102163,62,50-65,Female,Tier 1,East,Self-Employed,High School,98165.62,Middle,26664.03,0.05,0.414,40.0,35.0,1,2,0,0.052,1,0.905133,1,通过
+APP-102167,58,50-65,Male,Tier 2,West,Salaried,Bachelor,74074.81,Low,14055.83,0.5434,0.8169,40.0,30.7,4,2,0,0.1183,1,0.388105,0,复核 / 拒绝
+APP-102171,54,50-65,Female,Tier 1,West,Self-Employed,Master+,194394.54,Upper-Middle,72278.14,0.0562,0.0715,37.4,28.9,3,1,1,0.1357,1,0.979586,1,通过
+APP-102172,65,50-65,Male,Tier 2,South,Self-Employed,Master+,173825.82,Upper-Middle,67996.0,0.3876,0.8111,40.0,35.0,2,1,1,0.2665,1,0.886764,1,通过
+APP-102173,55,50-65,Female,Tier 1,West,Salaried,Bachelor,128891.99,Middle,33563.3,0.2171,0.2024,31.1,35.0,3,4,0,0.0792,1,0.86847,1,通过
+APP-102177,42,40-49,Male,Tier 3,East,Contract,Bachelor,103119.21,Middle,45330.32,0.6354,0.6683,27.7,24.3,3,2,1,0.2587,0,0.438783,0,复核 / 拒绝
+APP-102178,49,40-49,Male,Tier 3,West,Contract,High School,97720.57,Middle,42412.99,0.415,0.7726,25.5,25.8,2,2,2,0.1379,0,0.313958,0,复核 / 拒绝
+APP-102179,41,40-49,Male,Tier 1,South,Salaried,Master+,109839.66,Middle,47578.0,0.0787,0.5649,20.9,16.3,1,0,1,0.088,1,0.714468,1,通过
+APP-102180,52,50-65,Male,Tier 3,East,Salaried,Master+,84135.61,Middle,18509.96,0.5761,0.7897,29.6,25.9,4,1,0,0.2404,1,0.289558,0,复核 / 拒绝
+APP-102182,48,40-49,Male,Tier 1,West,Self-Employed,Bachelor,80197.43,Middle,29096.32,0.6413,0.6102,34.2,29.9,2,1,1,0.3676,1,0.522112,1,通过
+APP-102183,50,50-65,Female,Tier 1,South,Salaried,Bachelor,114185.47,Middle,42073.76,0.0628,0.3435,29.6,21.2,2,1,3,0.205,1,0.914257,1,通过
+APP-102184,49,40-49,Female,Tier 1,South,Salaried,Master+,213806.66,Upper-Middle,109566.08,0.05,0.4626,33.5,29.8,1,0,3,0.1378,1,0.985872,1,通过
+APP-102185,34,30-39,Male,Tier 2,West,Salaried,Bachelor,78268.13,Low,33816.73,0.2761,0.8153,20.3,8.8,1,3,3,0.1909,0,0.188535,0,复核 / 拒绝
+APP-102188,41,40-49,Female,Tier 2,West,Salaried,Bachelor,198333.35,Upper-Middle,72326.78,0.4771,0.7733,23.8,18.0,2,2,1,0.0864,1,0.710952,1,通过
+APP-102190,37,30-39,Female,Tier 2,South,Self-Employed,Bachelor,127157.42,Middle,59332.12,0.4785,0.3337,17.4,13.0,2,3,0,0.3037,0,0.498585,0,复核 / 拒绝
+APP-102194,50,50-65,Male,Tier 1,West,Contract,Bachelor,130264.62,Middle,64750.94,0.545,0.4639,32.0,27.4,3,2,2,0.3941,1,0.760078,1,通过
+APP-102199,28,21-29,Male,Tier 2,West,Salaried,High School,57776.43,Low,25839.0,0.4015,0.5762,10.7,2.6,2,1,2,0.0496,0,0.06802,0,复核 / 拒绝
+APP-102201,21,21-29,Male,Tier 2,East,Contract,Bachelor,106414.94,Middle,23992.66,0.5707,0.2323,1.0,0.0,2,1,4,0.4094,0,0.266025,0,复核 / 拒绝
+APP-102203,36,30-39,Female,Tier 1,West,Self-Employed,Bachelor,187133.23,Upper-Middle,48906.97,0.5255,0.5357,22.7,11.4,2,1,3,0.3231,1,0.73444,1,通过
+APP-102207,58,50-65,Male,Tier 1,West,Salaried,Master+,223537.83,High,27357.2,0.05,0.3192,39.5,35.0,3,2,3,0.3628,1,0.991417,1,通过
+APP-102208,31,30-39,Female,Tier 2,South,Salaried,Bachelor,189527.84,Upper-Middle,66501.46,0.6874,0.4151,6.8,6.2,3,0,2,0.263,1,0.58448,1,通过
+APP-102209,27,21-29,Male,Tier 1,Central,Contract,Bachelor,99670.13,Middle,49706.81,0.5063,0.5506,7.2,3.0,3,3,0,0.1768,1,0.081068,0,复核 / 拒绝
+APP-102210,52,50-65,Female,Tier 1,West,Salaried,High School,53527.21,Low,16352.86,0.3834,0.6101,29.5,32.3,3,2,2,0.35,1,0.393449,0,复核 / 拒绝
+APP-102211,55,50-65,Male,Tier 1,South,Salaried,Bachelor,74586.83,Low,20995.48,0.4825,0.1644,31.7,35.0,2,2,4,0.2191,1,0.761471,1,通过
+APP-102215,38,30-39,Male,Tier 1,Central,Salaried,High School,92693.88,Middle,21070.6,0.4925,0.2883,21.0,20.3,4,4,1,0.3936,1,0.291395,0,复核 / 拒绝
+APP-102216,41,40-49,Male,Tier 2,Central,Salaried,High School,79081.05,Low,34763.69,0.5416,0.808,22.3,19.7,4,2,3,0.1995,0,0.089959,0,复核 / 拒绝
+APP-102223,40,40-49,Female,Tier 3,East,Salaried,High School,76725.77,Low,43201.96,0.298,0.3584,19.7,17.3,1,0,3,0.1415,0,0.564498,1,通过
+APP-102228,34,30-39,Male,Tier 1,East,Salaried,Bachelor,117845.47,Middle,33152.76,0.05,0.2856,10.3,12.7,1,0,1,0.0931,1,0.829315,1,通过
+APP-102231,24,21-29,Male,Tier 2,East,Salaried,High School,91910.7,Middle,43188.4,0.354,0.5289,6.9,0.7,4,0,2,0.0882,0,0.143351,0,复核 / 拒绝
+APP-102236,32,30-39,Male,Tier 1,West,Salaried,Bachelor,103528.41,Middle,52913.01,0.1229,0.485,11.7,8.2,3,1,0,0.1399,0,0.469935,0,复核 / 拒绝
+APP-102238,42,40-49,Female,Tier 3,West,Salaried,Bachelor,147888.84,Upper-Middle,46811.28,0.496,0.2538,23.2,14.9,1,3,3,0.3072,1,0.727637,1,通过
+APP-102239,60,50-65,Male,Tier 2,South,Contract,Master+,120758.38,Middle,40453.95,0.604,0.7478,40.0,35.0,2,3,0,0.1589,1,0.578665,1,通过
+APP-102253,43,40-49,Male,Tier 1,South,Contract,High School,81069.66,Middle,13360.45,0.1739,0.6505,24.2,21.5,0,2,1,0.0854,1,0.557968,1,通过
+APP-102254,34,30-39,Male,Tier 1,South,Self-Employed,High School,97438.09,Middle,32144.83,0.2715,0.5394,14.1,5.9,1,3,1,0.1979,1,0.223263,0,复核 / 拒绝
+APP-102257,50,50-65,Male,Tier 3,East,Self-Employed,Bachelor,65993.31,Low,17788.14,0.4426,0.4015,26.4,25.4,2,2,3,0.3615,1,0.492556,0,复核 / 拒绝
+APP-102260,22,21-29,Male,Tier 2,East,Salaried,Bachelor,80241.96,Middle,39683.59,0.1393,0.3626,1.0,0.0,1,1,1,0.2146,1,0.354955,0,复核 / 拒绝
+APP-102262,22,21-29,Male,Tier 1,Central,Self-Employed,Bachelor,213337.03,Upper-Middle,38352.98,0.4951,0.1569,4.6,5.9,1,2,3,0.2762,0,0.701869,1,通过
+APP-102264,25,21-29,Male,Tier 1,Central,Contract,High School,133788.02,Middle,50575.67,0.1187,0.4672,1.0,0.0,3,0,1,0.3785,1,0.443901,0,复核 / 拒绝
+APP-102266,51,50-65,Male,Tier 1,West,Salaried,Bachelor,145979.23,Upper-Middle,83273.55,0.2302,0.3781,24.4,29.3,3,0,0,0.3157,1,0.932029,1,通过
+APP-102267,53,50-65,Female,Tier 3,East,Salaried,High School,65098.24,Low,19885.09,0.1735,0.1903,31.7,28.7,0,1,2,0.2927,1,0.893363,1,通过
+APP-102269,64,50-65,Male,Tier 3,East,Self-Employed,Bachelor,113726.77,Middle,23997.57,0.4692,0.5194,40.0,35.0,1,2,2,0.0551,1,0.796331,1,通过
+APP-102284,51,50-65,Male,Tier 3,South,Contract,Bachelor,35783.85,Low,12000.0,0.3735,0.3949,27.1,27.6,2,2,0,0.211,1,0.497546,0,复核 / 拒绝
+APP-102288,63,50-65,Female,Tier 1,East,Salaried,High School,200852.31,Upper-Middle,108323.41,0.1234,0.4713,40.0,35.0,2,2,1,0.2824,1,0.985997,1,通过
+APP-102293,54,50-65,Female,Tier 3,West,Salaried,High School,91603.71,Middle,51944.6,0.4636,0.3225,33.2,31.8,1,0,2,0.2752,1,0.819669,1,通过
+APP-102301,27,21-29,Male,Tier 2,South,Salaried,Bachelor,55239.0,Low,30913.91,0.5151,0.7151,4.4,0.0,4,2,1,0.2685,0,0.035599,0,复核 / 拒绝
+APP-102302,46,40-49,Female,Tier 3,West,Contract,High School,60363.58,Low,34691.98,0.5184,0.4666,26.5,24.7,1,2,1,0.425,0,0.416891,0,复核 / 拒绝
+APP-102303,60,50-65,Male,Tier 1,South,Salaried,Master+,137859.25,Middle,21037.89,0.4297,0.6547,40.0,35.0,2,1,1,0.3423,1,0.899977,1,通过
+APP-102305,25,21-29,Male,Tier 1,East,Self-Employed,High School,154122.2,Upper-Middle,49317.22,0.0532,0.2319,1.0,3.8,2,0,1,0.3874,1,0.769395,1,通过
+APP-102311,24,21-29,Male,Tier 1,East,Salaried,High School,99526.27,Middle,46216.14,0.4217,0.7813,1.0,4.7,4,0,4,0.2976,0,0.08921,0,复核 / 拒绝
+APP-102322,36,30-39,Female,Tier 1,West,Contract,Master+,149345.17,Upper-Middle,35111.91,0.0611,0.4242,18.4,19.8,0,2,2,0.4053,1,0.872485,1,通过
+APP-102326,36,30-39,Male,Tier 2,East,Salaried,Bachelor,93067.56,Middle,50218.13,0.532,0.5304,13.7,11.4,6,6,1,0.3417,0,0.068681,0,复核 / 拒绝
+APP-102327,28,21-29,Female,Tier 1,East,Salaried,Master+,79318.25,Low,12677.61,0.7314,0.6555,11.9,6.2,0,1,4,0.3143,0,0.088492,0,复核 / 拒绝
+APP-102336,41,40-49,Female,Tier 2,East,Self-Employed,Bachelor,133655.05,Middle,73553.11,0.0649,0.3273,21.1,15.5,1,2,0,0.088,1,0.827686,1,通过
+APP-102340,40,40-49,Male,Tier 1,Central,Salaried,High School,118280.41,Middle,67489.04,0.387,0.7917,23.4,17.6,4,2,2,0.2055,0,0.250579,0,复核 / 拒绝
+APP-102344,47,40-49,Female,Tier 3,East,Salaried,Master+,121872.46,Middle,42293.09,0.5319,0.4394,33.9,24.0,2,0,1,0.3639,1,0.830143,1,通过
+APP-102352,53,50-65,Male,Tier 3,East,Self-Employed,Bachelor,103224.73,Middle,34217.65,0.2,0.4685,29.4,28.9,1,1,2,0.1964,1,0.843855,1,通过
+APP-102354,34,30-39,Male,Tier 2,South,Contract,High School,95876.25,Middle,25128.29,0.7119,0.4468,19.3,11.1,1,2,1,0.3631,1,0.297328,0,复核 / 拒绝
+APP-102355,37,30-39,Female,Tier 3,Central,Salaried,Bachelor,140155.31,Upper-Middle,28467.18,0.2509,0.643,12.0,13.1,1,1,3,0.3095,1,0.612935,1,通过
+APP-102361,54,50-65,Female,Tier 1,South,Salaried,Bachelor,177630.22,Upper-Middle,90084.4,0.296,0.139,31.0,35.0,0,1,0,0.1456,1,0.986455,1,通过
+APP-102362,64,50-65,Male,Tier 1,South,Salaried,Bachelor,115634.19,Middle,47884.74,0.4786,0.4022,40.0,35.0,2,2,0,0.1276,0,0.882576,1,通过
+APP-102364,55,50-65,Male,Tier 1,East,Self-Employed,Master+,199328.47,Upper-Middle,90844.92,0.6453,0.4388,33.7,28.0,2,2,3,0.4476,1,0.86621,1,通过
+APP-102365,24,21-29,Male,Tier 2,South,Salaried,High School,53060.37,Low,13912.26,0.4856,0.2274,9.1,0.2,2,1,2,0.199,0,0.137537,0,复核 / 拒绝
+APP-102366,36,30-39,Female,Tier 1,South,Salaried,High School,75153.37,Low,23089.09,0.5356,0.2453,9.5,22.8,1,2,0,0.2864,1,0.357715,0,复核 / 拒绝
+APP-102367,28,21-29,Female,Tier 1,South,Salaried,Master+,118312.45,Middle,19119.97,0.7348,0.6104,3.5,7.2,3,0,0,0.1414,1,0.096919,0,复核 / 拒绝
+APP-102368,28,21-29,Female,Tier 3,East,Salaried,High School,95286.3,Middle,22019.64,0.7196,0.7135,2.8,3.4,2,3,1,0.2909,0,0.037548,0,复核 / 拒绝
+APP-102372,23,21-29,Female,Tier 2,East,Self-Employed,Bachelor,91453.19,Middle,20471.44,0.05,0.45,1.0,4.4,0,1,5,0.2032,1,0.351492,0,复核 / 拒绝
+APP-102374,52,50-65,Male,Tier 1,Central,Contract,High School,72183.47,Low,15161.57,0.2357,0.6386,35.3,25.7,3,2,0,0.2938,1,0.574763,1,通过
+APP-102375,65,50-65,Male,Tier 1,East,Salaried,Bachelor,108376.21,Middle,28337.8,0.1,0.3566,40.0,35.0,1,2,0,0.2277,1,0.967963,1,通过
+APP-102378,65,50-65,Male,Tier 2,Central,Salaried,Master+,197757.32,Upper-Middle,112499.4,0.4342,0.4906,40.0,35.0,1,1,1,0.308,1,0.959102,1,通过
+APP-102379,50,50-65,Female,Tier 1,West,Self-Employed,Bachelor,101622.26,Middle,13318.15,0.3026,0.456,30.6,26.6,2,0,1,0.2064,1,0.80271,1,通过
+APP-102391,29,21-29,Female,Tier 1,West,Salaried,Bachelor,79591.13,Low,16361.81,0.6724,0.8323,5.3,9.8,2,3,1,0.3039,0,0.040317,0,复核 / 拒绝
+APP-102393,30,30-39,Female,Tier 2,Central,Salaried,High School,101528.37,Middle,38625.51,0.5744,0.3804,7.8,8.6,0,2,2,0.3287,1,0.202008,0,复核 / 拒绝
+APP-102402,54,50-65,Female,Tier 1,West,Salaried,High School,118178.37,Middle,53484.61,0.1395,0.2671,30.0,28.5,2,2,2,0.3996,1,0.903167,1,通过
+APP-102410,44,40-49,Female,Tier 2,East,Salaried,Bachelor,149997.25,Upper-Middle,39103.87,0.7755,0.6188,24.1,25.8,5,3,4,0.2396,1,0.34898,0,复核 / 拒绝
+APP-102418,33,30-39,Female,Tier 1,South,Self-Employed,Bachelor,240037.82,High,31213.07,0.5686,0.4888,17.5,14.6,2,4,0,0.5188,1,0.872371,1,通过
+APP-102423,58,50-65,Female,Tier 2,East,Contract,High School,110453.34,Middle,27065.13,0.1785,0.6106,39.1,31.6,3,2,1,0.3295,1,0.882224,1,通过
+APP-102430,26,21-29,Male,Tier 1,East,Salaried,High School,125857.38,Middle,48795.47,0.2816,0.4551,7.6,0.0,0,1,2,0.331,1,0.514827,1,通过
+APP-102432,28,21-29,Female,Tier 3,South,Salaried,High School,79887.19,Low,26212.49,0.5716,0.4659,9.3,1.4,3,0,3,0.1417,0,0.108171,0,复核 / 拒绝
+APP-102433,35,30-39,Female,Tier 2,West,Contract,Bachelor,136832.9,Middle,75559.09,0.1635,0.6124,11.9,14.2,2,1,0,0.2022,1,0.641013,1,通过
+APP-102435,46,40-49,Female,Tier 2,East,Salaried,High School,62691.03,Low,29004.45,0.6647,0.8728,23.1,26.2,1,3,3,0.1822,0,0.094857,0,复核 / 拒绝
+APP-102438,58,50-65,Male,Tier 2,East,Salaried,Bachelor,135688.04,Middle,64019.37,0.125,0.1042,38.9,32.2,1,0,1,0.1956,1,0.989679,1,通过
+APP-102440,37,30-39,Female,Tier 3,Central,Salaried,High School,127660.41,Middle,19022.93,0.3511,0.2727,24.1,14.0,2,1,1,0.1046,1,0.686397,1,通过
+APP-102441,21,21-29,Male,Tier 1,Central,Salaried,Bachelor,63764.89,Low,24439.93,0.1958,0.3303,2.8,3.1,3,2,1,0.2311,0,0.157143,0,复核 / 拒绝
+APP-102443,30,30-39,Male,Tier 2,East,Salaried,High School,85917.57,Middle,25710.36,0.2291,0.2823,12.7,13.8,1,1,2,0.1309,1,0.526582,1,通过
+APP-102444,47,40-49,Male,Tier 1,West,Self-Employed,High School,176831.73,Upper-Middle,43812.35,0.0712,0.5153,31.1,22.9,0,0,0,0.345,1,0.972308,1,通过
+APP-102446,55,50-65,Female,Tier 3,East,Salaried,High School,49906.17,Low,12633.78,0.4033,0.6023,30.9,35.0,6,1,2,0.241,1,0.369114,0,复核 / 拒绝
+APP-102448,56,50-65,Female,Tier 2,East,Salaried,High School,134870.11,Middle,47016.6,0.4542,0.3474,36.0,35.0,1,1,3,0.3426,1,0.934612,1,通过
+APP-102449,28,21-29,Female,Tier 3,East,Salaried,High School,77580.53,Low,27510.95,0.6558,0.3359,5.6,1.8,1,0,4,0.2301,1,0.128599,0,复核 / 拒绝
+APP-102453,42,40-49,Male,Tier 1,Central,Salaried,Bachelor,210357.51,Upper-Middle,44874.63,0.2621,0.4057,16.2,22.6,0,1,1,0.1927,1,0.94912,1,通过
+APP-102460,36,30-39,Male,Tier 1,South,Salaried,High School,122859.31,Middle,16528.23,0.293,0.4327,13.5,19.0,3,2,3,0.2551,1,0.531946,1,通过
+APP-102466,34,30-39,Male,Tier 2,East,Contract,Bachelor,87293.1,Middle,12000.0,0.2075,0.3257,18.6,10.8,1,1,5,0.3595,1,0.703209,1,通过
+APP-102471,25,21-29,Male,Tier 1,Central,Self-Employed,High School,122855.29,Middle,25669.32,0.8306,0.6369,8.9,0.0,4,3,2,0.3038,0,0.024047,0,复核 / 拒绝
+APP-102477,28,21-29,Female,Tier 1,Central,Self-Employed,Bachelor,117635.66,Middle,39459.97,0.2329,0.4026,11.3,6.2,1,0,0,0.0805,0,0.501674,1,通过
+APP-102480,50,50-65,Male,Tier 3,East,Salaried,Bachelor,81316.56,Middle,28194.17,0.3952,0.3155,33.2,26.0,0,2,0,0.1739,1,0.824535,1,通过
+APP-102481,59,50-65,Male,Tier 2,Central,Contract,Bachelor,146361.4,Upper-Middle,45201.79,0.0897,0.1824,40.0,35.0,1,1,3,0.3703,1,0.988242,1,通过
+APP-102484,36,30-39,Female,Tier 1,South,Self-Employed,Master+,237510.9,High,102507.03,0.4953,0.5888,15.1,18.7,3,2,0,0.4278,0,0.789483,1,通过
+APP-102488,44,40-49,Male,Tier 3,West,Self-Employed,Master+,119933.9,Middle,65965.91,0.3332,0.4075,25.6,27.6,0,0,2,0.1599,1,0.732941,1,通过
+APP-102489,37,30-39,Female,Tier 2,South,Salaried,Bachelor,108723.44,Middle,61974.33,0.364,0.4962,16.8,22.3,1,2,0,0.2814,1,0.660311,1,通过
+APP-102490,36,30-39,Female,Tier 2,East,Self-Employed,Bachelor,40293.5,Low,22923.25,0.2794,0.3864,9.9,9.0,0,0,0,0.2402,1,0.322777,0,复核 / 拒绝
+APP-102491,32,30-39,Female,Tier 1,South,Salaried,Bachelor,165658.71,Upper-Middle,69109.62,0.1944,0.2353,15.4,7.3,0,1,0,0.2946,1,0.930342,1,通过
+APP-102496,57,50-65,Female,Tier 3,South,Salaried,Master+,60297.31,Low,12000.0,0.3549,0.4236,34.7,30.1,1,4,2,0.2837,0,0.514535,1,通过
+APP-102499,62,50-65,Female,Tier 1,Central,Salaried,Bachelor,128699.99,Middle,66680.7,0.2635,0.713,37.4,35.0,1,0,2,0.2741,1,0.923435,1,通过

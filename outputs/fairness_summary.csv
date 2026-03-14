@@ -1,0 +1,4 @@
+group_field,demographic_parity_difference,demographic_parity_ratio,equalized_odds_difference,equalized_odds_ratio
+age_group,0.6726,0.2641,0.556,0.1598
+region_tier,0.2017,0.7196,0.1847,0.4361
+income_segment,0.7099,0.2901,0.9048,0.0952

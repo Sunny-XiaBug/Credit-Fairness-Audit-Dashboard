@@ -1,0 +1,3 @@
+group_field,group_value,sample_size,auc,true_positive_rate,false_positive_rate,selection_rate,approval_rate,group_role,reference_group_value,pprev,pprev_disparity,precision_disparity,fpr_disparity,fnr_disparity,tpr_disparity
+age_group,50-65,279,0.8362,0.9449,0.6,0.914,0.914,参考组,50-65,0.914,1.0,1.0,1.0,1.0,1.0
+age_group,30-39,163,0.7445,0.6053,0.2857,0.5092,0.5092,比较组,50-65,0.5092,0.5571,0.8833,0.4762,7.1617,0.6406

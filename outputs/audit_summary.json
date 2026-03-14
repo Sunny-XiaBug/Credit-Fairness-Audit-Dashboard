@@ -1,0 +1,85 @@
+{
+  "generated_at_utc": "2026-03-14T10:48:17.224805+00:00",
+  "model_name": "逻辑回归（Logistic Regression）",
+  "target_column": "creditworthy",
+  "selected_group_fields": [
+    "age_group",
+    "region_tier",
+    "income_segment"
+  ],
+  "focus_group_field": "age_group",
+  "reference_group": "50-65",
+  "comparison_group": "30-39",
+  "excluded_training_columns": [
+    "gender",
+    "age_group",
+    "region_tier",
+    "income_segment"
+  ],
+  "test_size": 0.3,
+  "threshold": 0.5,
+  "threshold_grid": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7
+  ],
+  "overall_metrics": {
+    "auc": 0.8444,
+    "precision": 0.9102,
+    "recall": 0.7622,
+    "f1": 0.8297,
+    "ks": 0.5611
+  },
+  "fairness_summary": [
+    {
+      "group_field": "age_group",
+      "demographic_parity_difference": 0.6726,
+      "demographic_parity_ratio": 0.2641,
+      "equalized_odds_difference": 0.556,
+      "equalized_odds_ratio": 0.1598
+    },
+    {
+      "group_field": "region_tier",
+      "demographic_parity_difference": 0.2017,
+      "demographic_parity_ratio": 0.7196,
+      "equalized_odds_difference": 0.1847,
+      "equalized_odds_ratio": 0.4361
+    },
+    {
+      "group_field": "income_segment",
+      "demographic_parity_difference": 0.7099,
+      "demographic_parity_ratio": 0.2901,
+      "equalized_odds_difference": 0.9048,
+      "equalized_odds_ratio": 0.0952
+    }
+  ],
+  "audit_conclusion": "模型整体表现为 AUC=0.844、精确率=0.910、召回率=0.762、F1=0.830。在所选审计维度中，最高人口统计均等差异为 0.710，最高均衡机会差异为 0.905，对应较高公平性风险水平。在焦点字段“年龄分层”下，比较组“30-39”相对参考组“50-65”，在当前阈值 0.50 时的通过率差值为 -0.405，TPR 差值为 -0.340，FPR 差值为 -0.314。 Aequitas 对比结果显示，比较组“30-39”相对参考组“50-65”的关键差异为：通过率差异比率=0.557，TPR 差异比率=0.641，FPR 差异比率=0.476。 在已测试的阈值区间内，0.30 对应最低的已观测均衡机会差异，此时 F1 为 0.880。",
+  "artifact_paths": {
+    "dataset": "/Users/sunnyxia/Downloads/项目/2/outputs/synthetic_credit_data.csv",
+    "predictions": "/Users/sunnyxia/Downloads/项目/2/outputs/model_predictions.csv",
+    "overall_metrics": "/Users/sunnyxia/Downloads/项目/2/outputs/overall_model_metrics.csv",
+    "overall_metrics_json": "/Users/sunnyxia/Downloads/项目/2/outputs/overall_metrics.json",
+    "fairlearn_group_metrics": "/Users/sunnyxia/Downloads/项目/2/outputs/fairlearn_group_metrics.csv",
+    "group_metrics": "/Users/sunnyxia/Downloads/项目/2/outputs/group_metrics.csv",
+    "fairness_summary": "/Users/sunnyxia/Downloads/项目/2/outputs/fairness_summary.csv",
+    "fairness_metrics_json": "/Users/sunnyxia/Downloads/项目/2/outputs/fairness_metrics.json",
+    "group_comparison": "/Users/sunnyxia/Downloads/项目/2/outputs/group_comparison.csv",
+    "threshold_sensitivity": "/Users/sunnyxia/Downloads/项目/2/outputs/threshold_sensitivity.csv",
+    "threshold_analysis": "/Users/sunnyxia/Downloads/项目/2/outputs/threshold_analysis.csv",
+    "aequitas_bias_audit": "/Users/sunnyxia/Downloads/项目/2/outputs/aequitas_bias_audit.csv",
+    "report_markdown": "/Users/sunnyxia/Downloads/项目/2/outputs/model_fairness_audit_report.md",
+    "audit_report": "/Users/sunnyxia/Downloads/项目/2/outputs/audit_report.md",
+    "ai_audit_summary_json": "/Users/sunnyxia/Downloads/项目/2/outputs/ai_audit_summary.json",
+    "ai_audit_summary_markdown": "/Users/sunnyxia/Downloads/项目/2/outputs/ai_audit_summary.md",
+    "summary": "/Users/sunnyxia/Downloads/项目/2/outputs/audit_summary.json"
+  },
+  "aequitas_note": "年龄分层：已使用参考组“50-65”生成 Aequitas 偏差审计。 | 区域层级：已基于样本最多的群体生成 Aequitas 偏差审计。 | 收入分层：已基于样本最多的群体生成 Aequitas 偏差审计。",
+  "ai_audit_summary_status": "completed",
+  "ai_audit_summary_note": "AI 审计摘要已由 deepseek 生成。"
+}

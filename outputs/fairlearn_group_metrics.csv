@@ -1,0 +1,12 @@
+group_field,group_value,sample_size,auc,true_positive_rate,false_positive_rate,selection_rate,approval_rate
+age_group,21-29,145,0.7711,0.3889,0.0959,0.2414,0.2414
+age_group,30-39,163,0.7445,0.6053,0.2857,0.5092,0.5092
+age_group,40-49,163,0.8172,0.75,0.2258,0.6503,0.6503
+age_group,50-65,279,0.8362,0.9449,0.6,0.914,0.914
+region_tier,Tier 1,310,0.8208,0.8095,0.3276,0.7194,0.7194
+region_tier,Tier 2,270,0.8799,0.7681,0.1429,0.6222,0.6222
+region_tier,Tier 3,170,0.81,0.646,0.2632,0.5176,0.5176
+income_segment,High,13,0.8333,1.0,1.0,1.0,1.0
+income_segment,Low,131,0.8522,0.4706,0.0952,0.2901,0.2901
+income_segment,Middle,399,0.7947,0.7248,0.2574,0.6065,0.6065
+income_segment,Upper-Middle,207,0.7946,0.9072,0.7692,0.8986,0.8986

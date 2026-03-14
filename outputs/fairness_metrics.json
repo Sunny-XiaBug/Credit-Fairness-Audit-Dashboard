@@ -1,0 +1,25 @@
+{
+  "fairness_summary": [
+    {
+      "group_field": "age_group",
+      "demographic_parity_difference": 0.6726,
+      "demographic_parity_ratio": 0.2641,
+      "equalized_odds_difference": 0.556,
+      "equalized_odds_ratio": 0.1598
+    },
+    {
+      "group_field": "region_tier",
+      "demographic_parity_difference": 0.2017,
+      "demographic_parity_ratio": 0.7196,
+      "equalized_odds_difference": 0.1847,
+      "equalized_odds_ratio": 0.4361
+    },
+    {
+      "group_field": "income_segment",
+      "demographic_parity_difference": 0.7099,
+      "demographic_parity_ratio": 0.2901,
+      "equalized_odds_difference": 0.9048,
+      "equalized_odds_ratio": 0.0952
+    }
+  ]
+}
